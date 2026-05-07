@@ -9,7 +9,9 @@
     "pnpm": ">=10"
   },
   "scripts": {
-    "validate": "pnpm run validate:course",
-    "validate:course": "node tools/validate-course.mjs"
+    "validate": "pnpm run validate:course && pnpm run validate:links && pnpm run validate:workspaces",
+    "validate:course": "node tools/validate-course.mjs",
+    "validate:links": "node tools/validate-links.mjs",
+    "validate:workspaces": "pnpm --filter components-exercise-starter build && pnpm --filter components-exercise-solution build && pnpm --filter checkpoint-todo build"
   }
 }

@@ -1,0 +1,36 @@
+id: 09-routing
+title: Routing
+phase: 2
+level: beginner
+status: draft
+prerequisites:
+  - 00-prerequisites
+  - 01-angular-foundations
+  - 02-components-and-templates
+  - 03-bindings-and-control-flow
+  - 04-styling-and-ui-structure
+  - 05-directives-and-pipes
+  - 06-dependency-injection-and-services
+  - 07-http-and-data-access
+  - 08-forms
+outcomes:
+  - Explain how route structure shapes the user's navigation model and the application's feature boundaries.
+  - Design basic, nested, and parameterized routes that match the feature hierarchy instead of only matching file structure.
+  - Distinguish what belongs in routed components, guards, and resolvers.
+  - Reason about navigation, data readiness, and access control without mixing those concerns together.
+topics:
+  - angular-router
+  - route-structure
+  - nested-routes
+  - guards
+  - resolvers
+  - navigation-design
+lessons:
+  - id: 01-route-structure-and-navigation
+    file: lessons/01-route-structure-and-navigation.md
+  - id: 02-nested-routes-guards-and-resolvers
+    file: lessons/02-nested-routes-guards-and-resolvers.md
+  - id: 03-guided-route-design-refactor
+    file: lessons/03-guided-route-design-refactor.md
+exercise_count: 1
+checkpoint: phase-2-crud

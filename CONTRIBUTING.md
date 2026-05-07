@@ -65,3 +65,5 @@ The current priority order is:
 5. first checkpoint Angular app
 
 For module-by-module implementation, use `docs/MODULE_WORKFLOW.md`.
+
+For exercise work, use `docs/EXERCISE_WORKFLOW.md`. Before closing a phase, use `docs/PHASE_RELEASE_CHECKLIST.md`. When Angular version changes may affect guidance, use `docs/VERSION_DRIFT_REVIEW.md`.

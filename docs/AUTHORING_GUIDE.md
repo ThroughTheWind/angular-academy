@@ -80,3 +80,5 @@ The repository should evolve in this order:
 Use `docs/IMPLEMENTATION_BACKLOG.md` to track the current execution slice, milestone status, and next promoted work items.
 
 Use `docs/MODULE_WORKFLOW.md` for the step-by-step process of turning a module idea into a validated repository artifact.
+
+Use `docs/EXERCISE_WORKFLOW.md` for runnable or brief-only exercise creation, `docs/PHASE_RELEASE_CHECKLIST.md` before closing a milestone, and `docs/VERSION_DRIFT_REVIEW.md` when Angular version changes may affect course accuracy.

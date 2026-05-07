@@ -131,11 +131,11 @@ Goal: move from component basics to real application structure.
 
 ### Modules
 
-- `[ ]` create `05-directives-and-pipes`
-- `[ ]` create `06-dependency-injection-and-services`
-- `[ ]` create `07-http-and-data-access`
-- `[ ]` create `08-forms`
-- `[ ]` create `09-routing`
+- `[x]` create `05-directives-and-pipes`
+- `[x]` create `06-dependency-injection-and-services`
+- `[x]` create `07-http-and-data-access`
+- `[x]` create `08-forms`
+- `[x]` create `09-routing`
 
 ### Exercises And Apps
 
@@ -148,7 +148,7 @@ Goal: move from component basics to real application structure.
 ### Supporting Scope
 
 - `[ ]` add validation for module prerequisites and checkpoint references
-- `[ ]` add contributor guidance for exercise starter and solution parity
+- `[x]` add contributor guidance for exercise starter and solution parity
 
 Exit criteria:
 
@@ -253,18 +253,18 @@ These run across milestones and should be advanced in small slices.
 
 ### Validation And Tooling
 
-- `[~]` validate required module artifact presence
-- `[>]` validate link integrity across docs and modules
-- `[>]` validate required lesson and exercise counts per module
-- `[ ]` validate runnable exercise projects once starter apps exist
-- `[ ]` validate checkpoint app build health in CI
+- `[x]` validate required module artifact presence
+- `[x]` validate link integrity across docs and modules
+- `[x]` validate required lesson and exercise counts per module
+- `[x]` validate runnable exercise projects once starter apps exist
+- `[x]` validate checkpoint app build health in CI
 
 ### Author Workflow
 
-- `[>]` document the module creation workflow end to end
-- `[ ]` document the exercise creation workflow end to end
-- `[ ]` create a release checklist for phase-complete milestones
-- `[ ]` define how curriculum changes should be reviewed against Angular version drift
+- `[x]` document the module creation workflow end to end
+- `[x]` document the exercise creation workflow end to end
+- `[x]` create a release checklist for phase-complete milestones
+- `[x]` define how curriculum changes should be reviewed against Angular version drift
 
 ### Publishing And Delivery Model
 
@@ -276,16 +276,16 @@ These run across milestones and should be advanced in small slices.
 
 Use this queue for immediate implementation unless a blocking issue appears.
 
-1. `[x]` complete `00-prerequisites` with a guided implementation lesson and completion checklist
-2. `[x]` complete `01-angular-foundations` with a guided implementation lesson and completion checklist
-3. `[x]` create module `02-components-and-templates`
-4. `[x]` create module `03-bindings-and-control-flow`
-5. `[x]` create module `04-styling-and-ui-structure`
-6. `[x]` convert `exercises/01-components/` into a runnable Angular starter/solution pair
-7. `[x]` scaffold `apps/checkpoint-todo/` with Angular 21 CLI output and repo-aligned README notes
-8. `[x]` expand `tools/validate-course.mjs` to check for missing completion checklists
-9. `[x]` add author instructions for creating modules from `course/modules/_templates/`
-10. `[x]` add a milestone review checklist for declaring Milestone 1 complete
+1. `[>]` add a services and DI exercise set
+2. `[>]` add an HTTP and data-access exercise set
+3. `[>]` add a forms exercise set
+4. `[>]` add a routing exercise set
+5. `[>]` scaffold the phase 2 CRUD checkpoint app
+6. `[>]` add validation for module prerequisites and checkpoint references
+7. `[>]` extend root validation to the new phase 2 runnable exercise packages when they exist
+8. `[>]` create module `10-lifecycle-and-debugging`
+9. `[>]` create module `11-change-detection`
+10. `[>]` create module `12-rxjs-foundations`
 
 ## Blockers And Risk Rules
 

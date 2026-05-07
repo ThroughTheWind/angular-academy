@@ -221,6 +221,136 @@
 				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm validate"
 			],
 			"isBackground": false
+		},
+		{
+			"label": "Run full root validation",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm validate"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run full root validation",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm validate"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run full root validation",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm validate"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run course validation",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm run validate:course"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run link validation",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm run validate:links"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run course validation",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm run validate:course"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run link validation",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm run validate:links"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run course validation",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm run validate:course"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run link validation",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm run validate:links"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run course validation",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm run validate:course"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run link validation",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm run validate:links"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run course validation",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm run validate:course"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run full root validation",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm validate"
+			],
+			"isBackground": false
 		}
 	]
 }
