@@ -1,0 +1,28 @@
+<section class="filter-bar">
+  <div>
+    <p class="filter-bar__label">Queue view</p>
+
+    <div class="chip-row" role="toolbar" aria-label="Queue view filters">
+      @for (view of views; track view) {
+        <button
+          type="button"
+          class="chip"
+          [class.chip--active]="view === currentView()"
+          (click)="viewChange.emit(view)"
+        >
+          {{ viewLabels[view] }}
+        </button>
+      }
+    </div>
+  </div>
+
+  <label class="owner-field">
+    <span class="filter-bar__label">Owner focus</span>
+
+    <select [value]="currentOwner()" (change)="onOwnerChange($event)">
+      @for (owner of owners; track owner) {
+        <option [value]="owner">{{ ownerLabels[owner] }}</option>
+      }
+    </select>
+  </label>
+</section>

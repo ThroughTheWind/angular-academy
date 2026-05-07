@@ -18,7 +18,7 @@ This module teaches the first real application-structure decision in Angular: wh
 
 ## Exercise
 
-Analyze a feature with bloated component logic and decide what should move into a service, what should remain in the component, and how the service should be provided.
+Use the runnable exercise set in [../../../exercises/02-services/README.md](../../../exercises/02-services/README.md) to move queue state, persistence, and derived summary logic into a feature service while preserving the existing component tree.
 
 ## Completion Checklist
 

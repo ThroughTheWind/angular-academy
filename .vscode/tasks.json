@@ -351,6 +351,224 @@
 				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm validate"
 			],
 			"isBackground": false
+		},
+		{
+			"label": "Copy Angular exercise skeleton",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"$items = @('.editorconfig', '.gitignore', '.prettierrc', '.vscode', 'angular.json', 'package.json', 'public', 'src', 'tsconfig.app.json', 'tsconfig.json', 'tsconfig.spec.json', 'README.md'); foreach ($target in @('starter', 'solution')) { $source = Join-Path 'exercises/01-components/starter' ''; $destination = Join-Path 'exercises/02-services' $target; New-Item -ItemType Directory -Path $destination -Force | Out-Null; foreach ($item in $items) { Copy-Item (Join-Path $source $item) (Join-Path $destination $item) -Recurse -Force; } }"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build services starter",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm --filter services-exercise-starter build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Copy starter surface to solution",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"Copy-Item 'exercises/02-services/starter/package.json' 'exercises/02-services/solution/package.json' -Force; Copy-Item 'exercises/02-services/starter/angular.json' 'exercises/02-services/solution/angular.json' -Force; Copy-Item 'exercises/02-services/starter/README.md' 'exercises/02-services/solution/README.md' -Force; Remove-Item 'exercises/02-services/solution/src' -Recurse -Force; Copy-Item 'exercises/02-services/starter/src' 'exercises/02-services/solution/src' -Recurse -Force"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build services solution",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm --filter services-exercise-solution build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run full root validation",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm validate"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Copy HTTP exercise skeleton",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"$items = @('.editorconfig', '.gitignore', '.prettierrc', '.vscode', 'angular.json', 'package.json', 'public', 'src', 'tsconfig.app.json', 'tsconfig.json', 'tsconfig.spec.json', 'README.md'); foreach ($target in @('starter', 'solution')) { $source = Join-Path 'exercises/02-services/starter' ''; $destination = Join-Path 'exercises/03-http' $target; New-Item -ItemType Directory -Path $destination -Force | Out-Null; foreach ($item in $items) { Copy-Item (Join-Path $source $item) (Join-Path $destination $item) -Recurse -Force; } }"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build HTTP starter",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm --filter http-exercise-starter build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build HTTP starter",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm --filter http-exercise-starter build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Copy HTTP starter to solution",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"Copy-Item 'exercises/03-http/starter/package.json' 'exercises/03-http/solution/package.json' -Force; Copy-Item 'exercises/03-http/starter/angular.json' 'exercises/03-http/solution/angular.json' -Force; Copy-Item 'exercises/03-http/starter/README.md' 'exercises/03-http/solution/README.md' -Force; Remove-Item 'exercises/03-http/solution/src' -Recurse -Force; Copy-Item 'exercises/03-http/starter/src' 'exercises/03-http/solution/src' -Recurse -Force; Remove-Item 'exercises/03-http/solution/public' -Recurse -Force; Copy-Item 'exercises/03-http/starter/public' 'exercises/03-http/solution/public' -Recurse -Force"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build HTTP solution",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm --filter http-exercise-solution build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run full root validation",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm validate"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Copy forms exercise skeleton",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"$items = @('.editorconfig', '.gitignore', '.prettierrc', '.vscode', 'angular.json', 'package.json', 'public', 'src', 'tsconfig.app.json', 'tsconfig.json', 'tsconfig.spec.json', 'README.md'); foreach ($target in @('starter', 'solution')) { $source = Join-Path 'exercises/03-http/starter' ''; $destination = Join-Path 'exercises/04-forms' $target; New-Item -ItemType Directory -Path $destination -Force | Out-Null; foreach ($item in $items) { Copy-Item (Join-Path $source $item) (Join-Path $destination $item) -Recurse -Force; } }"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build forms starter",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm --filter forms-exercise-starter build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build forms starter",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm --filter forms-exercise-starter build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Copy forms starter to solution",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"Copy-Item 'exercises/04-forms/starter/package.json' 'exercises/04-forms/solution/package.json' -Force; Copy-Item 'exercises/04-forms/starter/angular.json' 'exercises/04-forms/solution/angular.json' -Force; Copy-Item 'exercises/04-forms/starter/README.md' 'exercises/04-forms/solution/README.md' -Force; Remove-Item 'exercises/04-forms/solution/src' -Recurse -Force; Copy-Item 'exercises/04-forms/starter/src' 'exercises/04-forms/solution/src' -Recurse -Force; Remove-Item 'exercises/04-forms/solution/public' -Recurse -Force; Copy-Item 'exercises/04-forms/starter/public' 'exercises/04-forms/solution/public' -Recurse -Force"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build forms solution",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm --filter forms-exercise-solution build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Copy routing exercise skeleton",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"$items = @('.editorconfig', '.gitignore', '.prettierrc', '.vscode', 'angular.json', 'package.json', 'public', 'src', 'tsconfig.app.json', 'tsconfig.json', 'tsconfig.spec.json', 'README.md'); foreach ($target in @('starter', 'solution')) { $source = Join-Path 'exercises/01-components/starter' ''; $destination = Join-Path 'exercises/05-routing' $target; New-Item -ItemType Directory -Path $destination -Force | Out-Null; foreach ($item in $items) { Copy-Item (Join-Path $source $item) (Join-Path $destination $item) -Recurse -Force; } }"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build routing starter",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm --filter routing-exercise-starter build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Copy routing starter to solution",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"Copy-Item 'exercises/05-routing/starter/package.json' 'exercises/05-routing/solution/package.json' -Force; Copy-Item 'exercises/05-routing/starter/angular.json' 'exercises/05-routing/solution/angular.json' -Force; Copy-Item 'exercises/05-routing/starter/README.md' 'exercises/05-routing/solution/README.md' -Force; Remove-Item 'exercises/05-routing/solution/src' -Recurse -Force; Copy-Item 'exercises/05-routing/starter/src' 'exercises/05-routing/solution/src' -Recurse -Force"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build routing solution",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm --filter routing-exercise-solution build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run full root validation",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm validate"
+			],
+			"isBackground": false
 		}
 	]
 }

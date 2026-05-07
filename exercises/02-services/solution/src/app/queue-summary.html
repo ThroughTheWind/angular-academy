@@ -1,0 +1,31 @@
+<section class="summary-panel">
+  <div class="summary-grid">
+    <article class="stat-card">
+      <span class="stat-card__label">Visible</span>
+      <strong>{{ summary().visibleCount }}</strong>
+    </article>
+
+    <article class="stat-card">
+      <span class="stat-card__label">Escalated</span>
+      <strong>{{ summary().escalatedCount }}</strong>
+    </article>
+
+    <article class="stat-card">
+      <span class="stat-card__label">Resolved</span>
+      <strong>{{ summary().resolvedCount }}</strong>
+    </article>
+  </div>
+
+  <article class="focus-card">
+    <p class="focus-card__eyebrow">Owner focus: {{ summary().ownerFocusLabel }}</p>
+
+    @if (selectedTicket(); as ticket) {
+      <h2>{{ ticket.title }}</h2>
+      <p>{{ ticket.nextStep }}</p>
+      <span class="focus-card__meta">{{ ticket.customer }} · {{ ticket.owner }}</span>
+    } @else {
+      <h2>No visible ticket selected</h2>
+      <p>Adjust the filters or restore a ticket to the current view.</p>
+    }
+  </article>
+</section>

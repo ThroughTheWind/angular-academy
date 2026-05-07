@@ -1,0 +1,54 @@
+{
+  "items": [
+    {
+      "ticket_id": 301,
+      "ticket_title": "Duplicate invoice triggered after retry",
+      "customer_name": "Northwind Labs",
+      "assigned_owner": "Ari",
+      "needs_escalation": true,
+      "is_resolved": false,
+      "status_note": "The billing screen retried after a timeout and created a second invoice draft.",
+      "follow_up_note": "Confirm whether the retry should be idempotent before the next release cut."
+    },
+    {
+      "ticket_id": 302,
+      "ticket_title": "Team cannot find the fulfillment handoff event",
+      "customer_name": "Paper Kite",
+      "assigned_owner": "Dina",
+      "needs_escalation": false,
+      "is_resolved": false,
+      "status_note": "The dashboard shows the order as packed, but the warehouse handoff is still missing.",
+      "follow_up_note": "Compare the event payload between staging and production queues."
+    },
+    {
+      "ticket_id": 303,
+      "ticket_title": "Resolved ticket still appears in the morning digest",
+      "customer_name": "Atlas Dental",
+      "assigned_owner": "Noel",
+      "needs_escalation": false,
+      "is_resolved": true,
+      "status_note": "Support marked the case done, but the follow-up summary still includes it as active.",
+      "follow_up_note": "Check whether the digest query excludes resolved records only after sync."
+    },
+    {
+      "ticket_id": 304,
+      "ticket_title": "Escalation note disappears after filter changes",
+      "customer_name": "Bright Shelf",
+      "assigned_owner": "Ari",
+      "needs_escalation": true,
+      "is_resolved": false,
+      "status_note": "Agents lose their place after changing owner filters and reopening the same case.",
+      "follow_up_note": "Preserve ticket selection when the chosen case is still visible after a filter change."
+    },
+    {
+      "ticket_id": 305,
+      "ticket_title": "Customer wants shipment issue reopened",
+      "customer_name": "Elm Studio",
+      "assigned_owner": "Dina",
+      "needs_escalation": false,
+      "is_resolved": true,
+      "status_note": "The request was marked done, but a replacement label is still pending from operations.",
+      "follow_up_note": "Clarify whether reopening should reset the owner or preserve the original queue."
+    }
+  ]
+}

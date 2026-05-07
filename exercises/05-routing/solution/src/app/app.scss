@@ -1,0 +1,89 @@
+.route-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.workspace-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nav-link,
+.inline-link {
+  color: #6b4721;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nav-link {
+  border-radius: 999px;
+  padding: 10px 16px;
+  background: #f1e5cf;
+}
+
+.nav-link--active {
+  background: #5f4327;
+  color: #fff6eb;
+}
+
+.access-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #5b4a3b;
+}
+
+.route-panel {
+  display: grid;
+  gap: 20px;
+}
+
+.route-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.route-list {
+  margin: 0;
+  padding-left: 18px;
+  line-height: 1.8;
+}
+
+.detail-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.detail-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+}
+
+.detail-meta dt {
+  color: #7a6552;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.detail-meta dd {
+  margin: 6px 0 0;
+}
+
+@media (max-width: 720px) {
+  .route-card-grid,
+  .detail-meta {
+    grid-template-columns: 1fr;
+  }
+}

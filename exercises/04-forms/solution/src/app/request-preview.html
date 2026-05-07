@@ -1,0 +1,60 @@
+<aside class="preview-panel">
+  <p class="preview-panel__eyebrow">Request preview</p>
+  <h2>{{ draft().requestName || 'Untitled request' }}</h2>
+
+  <dl class="preview-grid">
+    <div>
+      <dt>Type</dt>
+      <dd>{{ requestTypeLabels[draft().requestType] }}</dd>
+    </div>
+    <div>
+      <dt>Owner</dt>
+      <dd>{{ ownerLabels[draft().owner] }}</dd>
+    </div>
+    <div>
+      <dt>Window</dt>
+      <dd>{{ draft().startDate || 'TBD' }} to {{ draft().endDate || 'TBD' }}</dd>
+    </div>
+    <div>
+      <dt>Approval</dt>
+      <dd>
+        @if (draft().requiresApproval) {
+          {{ approvalChannelLabel }}
+        } @else {
+          Not required
+        }
+      </dd>
+    </div>
+  </dl>
+
+  <section class="preview-copy">
+    <h3>Impact summary</h3>
+    <p>{{ draft().impactSummary || 'Add the user or system impact here.' }}</p>
+  </section>
+
+  @if (draft().requestType === 'maintenance') {
+    <section class="preview-copy">
+      <h3>Rollback plan</h3>
+      <p>{{ draft().rollbackPlan || 'No rollback plan yet.' }}</p>
+    </section>
+  }
+
+  @if (draft().requestType === 'incident') {
+    <section class="preview-copy">
+      <h3>Incident commander</h3>
+      <p>{{ draft().incidentCommander || 'No incident commander assigned yet.' }}</p>
+    </section>
+  }
+
+  @if (isSubmitting()) {
+    <article class="preview-state">Submitting the request through the shared gateway...</article>
+  }
+
+  @if (confirmationId()) {
+    <article class="preview-state preview-state--success">Confirmation: {{ confirmationId() }}</article>
+  }
+
+  @if (submissionError()) {
+    <article class="preview-state preview-state--error">{{ submissionError() }}</article>
+  }
+</aside>

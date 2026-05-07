@@ -139,10 +139,10 @@ Goal: move from component basics to real application structure.
 
 ### Exercises And Apps
 
-- `[ ]` add a services and DI exercise set
-- `[ ]` add an HTTP and data-access exercise set
-- `[ ]` add a forms exercise set
-- `[ ]` add a routing exercise set
+- `[x]` add a services and DI exercise set
+- `[x]` add an HTTP and data-access exercise set
+- `[x]` add a forms exercise set
+- `[x]` add a routing exercise set
 - `[ ]` scaffold the phase 2 CRUD checkpoint app
 
 ### Supporting Scope
@@ -276,10 +276,10 @@ These run across milestones and should be advanced in small slices.
 
 Use this queue for immediate implementation unless a blocking issue appears.
 
-1. `[>]` add a services and DI exercise set
-2. `[>]` add an HTTP and data-access exercise set
-3. `[>]` add a forms exercise set
-4. `[>]` add a routing exercise set
+1. `[x]` add a services and DI exercise set
+2. `[x]` add an HTTP and data-access exercise set
+3. `[x]` add a forms exercise set
+4. `[x]` add a routing exercise set
 5. `[>]` scaffold the phase 2 CRUD checkpoint app
 6. `[>]` add validation for module prerequisites and checkpoint references
 7. `[>]` extend root validation to the new phase 2 runnable exercise packages when they exist

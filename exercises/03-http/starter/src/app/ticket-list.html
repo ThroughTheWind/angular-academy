@@ -1,0 +1,38 @@
+<section class="ticket-list">
+  @for (ticket of tickets(); track ticket.id) {
+    <article class="ticket-card" [class.ticket-card--selected]="ticket.id === selectedTicketId()">
+      <div class="ticket-card__meta">
+        <span>{{ ticket.customer }}</span>
+        <span>{{ ticket.owner }}</span>
+      </div>
+
+      <h2>{{ ticket.title }}</h2>
+      <p>{{ ticket.summary }}</p>
+
+      <div class="ticket-card__flags">
+        <span class="flag" [class.flag--accent]="ticket.escalated">
+          {{ ticket.escalated ? 'Escalated' : 'Stable' }}
+        </span>
+        <span class="flag" [class.flag--resolved]="ticket.resolved">
+          {{ ticket.resolved ? 'Resolved' : 'Open' }}
+        </span>
+      </div>
+
+      <div class="ticket-card__actions">
+        <button type="button" class="action action--secondary" (click)="ticketSelect.emit(ticket.id)">
+          Focus
+        </button>
+        <button type="button" class="action action--secondary" (click)="escalationToggle.emit(ticket.id)">
+          {{ ticket.escalated ? 'Clear escalation' : 'Escalate' }}
+        </button>
+        <button type="button" class="action" (click)="resolvedToggle.emit(ticket.id)">
+          {{ ticket.resolved ? 'Reopen' : 'Resolve' }}
+        </button>
+      </div>
+    </article>
+  } @empty {
+    <article class="ticket-empty">
+      No tickets match the current filters. Change the view or owner focus.
+    </article>
+  }
+</section>

@@ -18,7 +18,7 @@ This module teaches forms as stateful application surfaces rather than a pile of
 
 ## Exercise
 
-Review a form-heavy feature and decide which Angular form approach fits it, where validation should live, and how submission state should be represented.
+Use the runnable exercise set in [../../../exercises/04-forms/README.md](../../../exercises/04-forms/README.md) to refactor a growing release-request form into a clearer form model while keeping submission and server-failure state visible in the component.
 
 ## Completion Checklist
 

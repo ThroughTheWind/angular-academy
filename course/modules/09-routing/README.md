@@ -18,7 +18,7 @@ This module closes the Phase 2 curriculum spine by teaching routing as applicati
 
 ## Exercise
 
-Review an application's route design and propose a clearer route tree, including what should load in the route, what should be gated by a guard, and what should be prepared by a resolver.
+Use the runnable exercise set in [../../../exercises/05-routing/README.md](../../../exercises/05-routing/README.md) to regroup request routes, move edit access into a guard, and prepare route-readiness data with a resolver.
 
 ## Completion Checklist
 

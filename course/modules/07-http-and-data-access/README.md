@@ -18,7 +18,7 @@ This module introduces external data without letting transport concerns take ove
 
 ## Exercise
 
-Review a feature that fetches remote data directly in the component and propose a data-access boundary that handles mapping, loading, and error behavior more clearly.
+Use the runnable exercise set in [../../../exercises/03-http/README.md](../../../exercises/03-http/README.md) to move transport details and API-to-UI mapping behind a dedicated data-access service while keeping screen-specific loading and error states in the component.
 
 ## Completion Checklist
 
