@@ -5,6 +5,13 @@ import process from 'node:process';
 const rootDir = process.cwd();
 const modulesDir = path.join(rootDir, 'course', 'modules');
 const requiredEntries = ['module.yaml', 'README.md', 'lessons', 'exercises', 'solutions', 'notes'];
+const requiredNotesFiles = ['completion-checklist.md'];
+const minimumMarkdownCounts = {
+  lessons: 2,
+  exercises: 1,
+  solutions: 1,
+  notes: 2,
+};
 const requiredYamlKeys = [
   'id',
   'title',
@@ -18,13 +25,14 @@ const requiredYamlKeys = [
   'exercise_count'
 ];
 
-async function directoryHasMarkdownFiles(dirPath) {
+async function countMarkdownFiles(dirPath) {
   const entries = await readdir(dirPath, { withFileTypes: true });
-  return entries.some((entry) => entry.isFile() && entry.name.endsWith('.md'));
+  return entries.filter((entry) => entry.isFile() && entry.name.endsWith('.md')).length;
 }
 
 async function validateModule(modulePath, moduleName) {
   const issues = [];
+  let configuredExerciseCount = null;
 
   for (const entry of requiredEntries) {
     try {
@@ -44,6 +52,11 @@ async function validateModule(modulePath, moduleName) {
         issues.push(`${moduleName}: module.yaml is missing key ${key}`);
       }
     }
+
+    const exerciseCountMatch = yamlText.match(/^exercise_count:\s*(\d+)$/m);
+    if (exerciseCountMatch) {
+      configuredExerciseCount = Number(exerciseCountMatch[1]);
+    }
   } catch {
     issues.push(`${moduleName}: unable to read module.yaml`);
   }
@@ -51,12 +64,30 @@ async function validateModule(modulePath, moduleName) {
   for (const contentDir of ['lessons', 'exercises', 'solutions', 'notes']) {
     const fullPath = path.join(modulePath, contentDir);
     try {
-      const hasMarkdown = await directoryHasMarkdownFiles(fullPath);
-      if (!hasMarkdown) {
-        issues.push(`${moduleName}: ${contentDir} must contain at least one Markdown file`);
+      const markdownCount = await countMarkdownFiles(fullPath);
+      const minimumCount = minimumMarkdownCounts[contentDir] ?? 1;
+
+      if (markdownCount < minimumCount) {
+        issues.push(
+          `${moduleName}: ${contentDir} must contain at least ${minimumCount} Markdown file(s)`,
+        );
+      }
+
+      if (contentDir === 'exercises' && configuredExerciseCount !== null && markdownCount < configuredExerciseCount) {
+        issues.push(
+          `${moduleName}: exercises directory has ${markdownCount} Markdown file(s) but module.yaml declares exercise_count ${configuredExerciseCount}`,
+        );
       }
     } catch {
       issues.push(`${moduleName}: unable to inspect ${contentDir}`);
+    }
+  }
+
+  for (const noteFile of requiredNotesFiles) {
+    try {
+      await stat(path.join(modulePath, 'notes', noteFile));
+    } catch {
+      issues.push(`${moduleName}: notes is missing required file ${noteFile}`);
     }
   }
 

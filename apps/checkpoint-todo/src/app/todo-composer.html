@@ -1,0 +1,31 @@
+<section class="composer-card">
+  <div class="composer-card__header">
+    <h2>Add a new todo</h2>
+    <p>Use two-way binding to stage a new task, then emit the result back to the parent.</p>
+  </div>
+
+  <label class="field">
+    <span>Title</span>
+    <input [(ngModel)]="draftTitle" placeholder="Refactor task card into a child component" />
+  </label>
+
+  <label class="field">
+    <span>Learning track</span>
+    <select [(ngModel)]="draftTrack">
+      @for (track of trackOptions; track track) {
+        <option [ngValue]="track">{{ trackLabels[track] }}</option>
+      }
+    </select>
+  </label>
+
+  <label class="field">
+    <span>Note</span>
+    <textarea
+      [(ngModel)]="draftNote"
+      rows="3"
+      placeholder="Why does this task matter for the checkpoint?"
+    ></textarea>
+  </label>
+
+  <button type="button" class="primary-action" (click)="submit()">Add todo</button>
+</section>

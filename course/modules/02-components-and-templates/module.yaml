@@ -1,0 +1,28 @@
+id: 02-components-and-templates
+title: Components And Templates
+phase: 1
+level: beginner
+status: draft
+prerequisites:
+  - 00-prerequisites
+  - 01-angular-foundations
+outcomes:
+  - Break a small feature into components with clear responsibilities.
+  - Structure Angular templates for readability, semantics, and maintainability.
+  - Distinguish component boundaries from binding and control-flow concerns that are handled in later modules.
+  - Refactor an overloaded component into smaller, easier-to-understand UI pieces.
+topics:
+  - component-anatomy
+  - component-boundaries
+  - template-structure
+  - semantic-html
+  - template-readability
+lessons:
+  - id: 01-component-boundaries
+    file: lessons/01-component-boundaries.md
+  - id: 02-template-structure-and-readability
+    file: lessons/02-template-structure-and-readability.md
+  - id: 03-guided-refactor-into-components
+    file: lessons/03-guided-refactor-into-components.md
+exercise_count: 1
+checkpoint: checkpoint-todo

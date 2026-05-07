@@ -23,5 +23,7 @@ lessons:
     file: lessons/01-angular-mental-model.md
   - id: 02-components-templates-and-styles
     file: lessons/02-components-templates-and-styles.md
+  - id: 03-building-a-first-interactive-component
+    file: lessons/03-building-a-first-interactive-component.md
 exercise_count: 1
 checkpoint: checkpoint-todo

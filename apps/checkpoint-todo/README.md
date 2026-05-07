@@ -1,21 +1,27 @@
-# Checkpoint Todo App
+# Checkpoint Todo
 
-This directory is reserved for the first runnable Angular checkpoint application.
+This is the first real Angular 21 checkpoint application for the beginner path.
 
-## Planned Teaching Goals
+## Teaching Goals
 
-- create and structure a modern Angular 21 application
-- practice standalone components and routing-ready structure
-- reinforce templates, bindings, inputs and outputs, and styling decisions
-- prepare learners for services, state, and persistence in later phases
+- practice standalone components in a small component tree
+- reinforce bindings, inputs, outputs, and built-in control flow
+- keep local application state in one place before services are introduced
+- practice styling ownership and readable UI structure
 
-## Planned Scope
+## Included Features
 
-The first version should stay intentionally small:
+- create todos
+- filter todos by state
+- toggle completion
+- remove todos
+- tag todos by learning track
 
-- list tasks
-- add and remove tasks
-- filter tasks
-- split UI into multiple components
+## Commands
 
-The application code will be added after the first lesson and exercise pattern is stable.
+- Start: `pnpm start`
+- Build: `pnpm build`
+
+## Scope Notes
+
+This checkpoint deliberately does not introduce routing, services, or remote data. It is meant to consolidate the first beginner modules before Phase 2 introduces broader application-building patterns.

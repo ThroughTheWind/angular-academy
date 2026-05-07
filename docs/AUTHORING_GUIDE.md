@@ -76,3 +76,7 @@ The repository should evolve in this order:
 3. first real modules
 4. first checkpoint app
 5. validation expansion
+
+Use `docs/IMPLEMENTATION_BACKLOG.md` to track the current execution slice, milestone status, and next promoted work items.
+
+Use `docs/MODULE_WORKFLOW.md` for the step-by-step process of turning a module idea into a validated repository artifact.

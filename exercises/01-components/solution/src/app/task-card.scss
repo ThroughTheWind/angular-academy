@@ -1,0 +1,70 @@
+:host {
+  display: block;
+}
+
+.task-card {
+  border: 1px solid rgba(88, 61, 33, 0.14);
+  border-radius: 24px;
+  background: rgba(255, 251, 245, 0.82);
+  box-shadow: 0 18px 40px rgba(56, 35, 14, 0.08);
+  padding: 18px;
+}
+
+.task-card__meta,
+.task-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.task-card__meta {
+  margin-bottom: 14px;
+}
+
+.task-card h3 {
+  margin: 0 0 10px;
+  font-size: 1.15rem;
+}
+
+.task-card p {
+  margin: 0 0 18px;
+  color: #5f5146;
+  line-height: 1.6;
+}
+
+.task-tag,
+.task-owner,
+.task-status {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+}
+
+.task-tag {
+  background: #f1e5cf;
+  color: #6b4721;
+  font-weight: 700;
+}
+
+.task-owner,
+.task-status {
+  background: #f8f2e7;
+  color: #65564a;
+}
+
+.task-status--done {
+  background: #dcefdc;
+  color: #235729;
+}
+
+.task-action {
+  border: 0;
+  border-radius: 12px;
+  padding: 10px 14px;
+  background: #2f6d67;
+  color: #effaf8;
+  cursor: pointer;
+}

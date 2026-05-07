@@ -1,0 +1,12 @@
+<div class="filter-row" role="toolbar" aria-label="Focus filters">
+  @for (filter of filters; track filter) {
+    <button
+      type="button"
+      class="filter-chip"
+      [class.active]="filter === currentFilter()"
+      (click)="filterChange.emit(filter)"
+    >
+      {{ filterLabels[filter] }}
+    </button>
+  }
+</div>

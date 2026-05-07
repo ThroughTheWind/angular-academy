@@ -13,10 +13,15 @@ This module establishes the baseline skills required before Angular becomes the 
 
 - `01-web-platform-baseline.md`
 - `02-typescript-readiness.md`
+- `03-local-tooling-verification.md`
 
 ## Exercise
 
 Audit your current readiness and identify the topics that need reinforcement before beginning Angular-specific work.
+
+## Completion Checklist
+
+See `notes/completion-checklist.md` before moving on to Angular-specific modules.
 
 ## Exit Criteria
 

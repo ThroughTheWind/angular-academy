@@ -1,0 +1,19 @@
+<article class="task-card">
+  <div class="task-card__meta">
+    <span class="task-tag">{{ filterLabels[task().track] }}</span>
+    <span class="task-owner">{{ task().owner }}</span>
+  </div>
+
+  <h3>{{ task().title }}</h3>
+  <p>{{ task().summary }}</p>
+
+  <div class="task-card__footer">
+    <span class="task-status" [class.task-status--done]="task().complete">
+      {{ task().complete ? 'Ready for review' : task().status }}
+    </span>
+
+    <button type="button" class="task-action" (click)="toggleTask.emit(task().id)">
+      {{ task().complete ? 'Mark active' : 'Mark ready' }}
+    </button>
+  </div>
+</article>

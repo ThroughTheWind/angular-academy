@@ -41,6 +41,7 @@ Before opening a pull request:
 2. Update related docs when structure or conventions change.
 3. Ensure validation passes once dependencies are installed.
 4. Confirm the change still teaches Angular 21 practices unless it is intentionally contrasting older patterns.
+5. Update `docs/IMPLEMENTATION_BACKLOG.md` if the change advances, reorders, or narrows tracked execution work.
 
 ## AI-Assisted Authoring
 
@@ -62,3 +63,5 @@ The current priority order is:
 3. curriculum and templates
 4. first lessons and exercises
 5. first checkpoint Angular app
+
+For module-by-module implementation, use `docs/MODULE_WORKFLOW.md`.

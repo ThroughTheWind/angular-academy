@@ -1,0 +1,33 @@
+:host {
+  display: block;
+  margin-bottom: 20px;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 16px;
+  background: #e4e2f6;
+  color: #413d6d;
+  cursor: pointer;
+}
+
+.filter-pill strong {
+  display: inline-flex;
+  min-width: 24px;
+  justify-content: center;
+}
+
+.filter-pill.active {
+  background: #2d2b56;
+  color: #faf9ff;
+}

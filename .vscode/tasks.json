@@ -18,6 +18,209 @@
 				"tools/validate-course.mjs"
 			],
 			"isBackground": false
+		},
+		{
+			"label": "Validate course scaffold",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"tools/validate-course.mjs"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Validate course scaffold",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"tools/validate-course.mjs"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Validate course scaffold",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"tools/validate-course.mjs"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Validate course scaffold",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"tools/validate-course.mjs"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Validate course scaffold",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"tools/validate-course.mjs"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Validate course scaffold",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"tools/validate-course.mjs"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Check pnpm availability",
+			"type": "shell",
+			"command": "pnpm",
+			"args": [
+				"--version"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Check pnpm availability noninteractive",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& pnpm --version"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Scaffold components starter workspace",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& pnpm dlx @angular/cli@21 new components-exercise-starter --directory exercises/01-components/starter --skip-git --package-manager pnpm --style scss --routing false --ssr false --skip-tests --defaults --force --ai-config none"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Scaffold components starter workspace noninteractive",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& pnpm dlx @angular/cli@21 new components-exercise-starter --directory exercises/01-components/starter --skip-git --package-manager pnpm --style scss --routing false --ssr false --skip-tests --defaults --interactive false --force --ai-config none"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Scaffold components starter workspace noninteractive",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& pnpm dlx @angular/cli@21 new components-exercise-starter --directory exercises/01-components/starter --skip-git --package-manager pnpm --style scss --routing false --ssr false --skip-tests --defaults --interactive false --force --ai-config none"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Scaffold components solution workspace noninteractive",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& pnpm dlx @angular/cli@21 new components-exercise-solution --directory exercises/01-components/solution --skip-git --package-manager pnpm --style scss --routing false --ssr false --skip-tests --defaults --interactive false --force --ai-config none"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Install workspace dependencies",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& pnpm install --no-frozen-lockfile"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build components starter",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& pnpm --filter components-exercise-starter build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build components solution",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& pnpm --filter components-exercise-solution build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build components starter noninteractive",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm --filter components-exercise-starter build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build components solution noninteractive",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm --filter components-exercise-solution build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Scaffold checkpoint todo workspace",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& pnpm dlx @angular/cli@21 new checkpoint-todo --directory apps/checkpoint-todo --skip-git --package-manager pnpm --style scss --routing false --ssr false --skip-tests --defaults --interactive false --force --ai-config none"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Install workspace dependencies after checkpoint app",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& pnpm install --no-frozen-lockfile"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build checkpoint todo noninteractive",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm --filter checkpoint-todo build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Validate course scaffold",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm validate"
+			],
+			"isBackground": false
 		}
 	]
 }

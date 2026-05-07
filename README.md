@@ -14,6 +14,7 @@ The curriculum targets Angular 21 and teaches current Angular defaults and trade
 ## Repository Layout
 
 - `docs/` contains the curriculum, learning paths, setup instructions, and authoring rules.
+- `docs/IMPLEMENTATION_BACKLOG.md` tracks execution order, status, and milestone exit criteria.
 - `course/modules/` contains phase and module source content with structured metadata.
 - `apps/` contains checkpoint and capstone Angular applications.
 - `exercises/` contains starter and solution projects for hands-on practice.
@@ -48,3 +49,5 @@ pnpm validate
 ```
 
 This repository will use validation scripts to ensure module metadata and required teaching artifacts stay complete as the course grows.
+
+For implementation sequencing and current status, use `docs/IMPLEMENTATION_BACKLOG.md` as the source of truth.

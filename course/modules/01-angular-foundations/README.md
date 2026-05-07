@@ -14,10 +14,15 @@ This module introduces the Angular mental model and the first core primitives le
 
 - `01-angular-mental-model.md`
 - `02-components-templates-and-styles.md`
+- `03-building-a-first-interactive-component.md`
 
 ## Exercise
 
 Plan and describe a simple component tree for a small feature before building the first checkpoint app.
+
+## Completion Checklist
+
+See `notes/completion-checklist.md` before moving into the deeper component, binding, and styling modules.
 
 ## Exit Criteria
 

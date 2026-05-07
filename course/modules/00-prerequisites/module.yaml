@@ -19,5 +19,7 @@ lessons:
     file: lessons/01-web-platform-baseline.md
   - id: 02-typescript-readiness
     file: lessons/02-typescript-readiness.md
+  - id: 03-local-tooling-verification
+    file: lessons/03-local-tooling-verification.md
 exercise_count: 1
 checkpoint: none

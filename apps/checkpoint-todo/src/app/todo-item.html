@@ -1,0 +1,18 @@
+<article class="todo-card" [class.todo-card--done]="todo().done">
+  <div class="todo-card__meta">
+    <span class="track-chip">{{ trackLabels[todo().track] }}</span>
+    <span class="state-chip">{{ todo().done ? 'Done' : 'Active' }}</span>
+  </div>
+
+  <h3>{{ todo().title }}</h3>
+  <p>{{ todo().note }}</p>
+
+  <div class="todo-card__actions">
+    <button type="button" class="ghost-action" (click)="toggleRequested.emit(todo().id)">
+      {{ todo().done ? 'Reopen' : 'Complete' }}
+    </button>
+    <button type="button" class="danger-action" (click)="removeRequested.emit(todo().id)">
+      Remove
+    </button>
+  </div>
+</article>
