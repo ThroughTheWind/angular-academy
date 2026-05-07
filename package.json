@@ -1,0 +1,15 @@
+{
+  "name": "angular-academy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Angular 21 course repository from beginner to senior-level mastery.",
+  "packageManager": "pnpm@10.11.0",
+  "engines": {
+    "node": ">=22.12.0 <25",
+    "pnpm": ">=10"
+  },
+  "scripts": {
+    "validate": "pnpm run validate:course",
+    "validate:course": "node tools/validate-course.mjs"
+  }
+}

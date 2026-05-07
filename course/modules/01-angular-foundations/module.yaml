@@ -1,0 +1,27 @@
+id: 01-angular-foundations
+title: Angular Foundations
+phase: 1
+level: beginner
+status: draft
+prerequisites:
+  - 00-prerequisites
+outcomes:
+  - Explain Angular application structure and the role of the CLI.
+  - Build simple standalone components with templates and styles.
+  - Use interpolation, property binding, event binding, two-way binding, and basic component communication.
+  - Reason about when a template concern belongs in markup, component state, or styling.
+topics:
+  - angular-cli
+  - standalone-components
+  - templates
+  - bindings
+  - inputs
+  - outputs
+  - styling
+lessons:
+  - id: 01-angular-mental-model
+    file: lessons/01-angular-mental-model.md
+  - id: 02-components-templates-and-styles
+    file: lessons/02-components-templates-and-styles.md
+exercise_count: 1
+checkpoint: checkpoint-todo

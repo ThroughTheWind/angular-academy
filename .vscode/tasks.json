@@ -1,0 +1,23 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Initialize Git repository",
+			"type": "shell",
+			"command": "git",
+			"args": [
+				"init"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Validate course scaffold",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"tools/validate-course.mjs"
+			],
+			"isBackground": false
+		}
+	]
+}

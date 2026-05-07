@@ -1,0 +1,23 @@
+id: 00-prerequisites
+title: Web Platform and Tooling Baseline
+phase: 0
+level: beginner
+status: draft
+prerequisites: []
+outcomes:
+  - Explain the HTML, CSS, and TypeScript knowledge expected before Angular-specific work begins.
+  - Verify a local development environment can support Angular 21 projects.
+  - Identify frontend gaps that would slow Angular learning later.
+topics:
+  - html
+  - css
+  - typescript
+  - node
+  - package-management
+lessons:
+  - id: 01-web-platform-baseline
+    file: lessons/01-web-platform-baseline.md
+  - id: 02-typescript-readiness
+    file: lessons/02-typescript-readiness.md
+exercise_count: 1
+checkpoint: none

@@ -1,0 +1,15 @@
+id: 00-template
+title: Template Module
+phase: 0
+level: beginner
+status: template
+prerequisites: []
+outcomes:
+  - Replace this with measurable learning outcomes.
+topics:
+  - replace-this-topic
+lessons:
+  - id: 01-template-lesson
+    file: lessons/01-template-lesson.md
+exercise_count: 1
+checkpoint: none
