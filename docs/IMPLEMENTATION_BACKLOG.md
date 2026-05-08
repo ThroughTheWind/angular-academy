@@ -208,8 +208,8 @@ Goal: teach the production-facing Angular surface, including testing layers, ren
 - `[~]` add testing exercises across unit, component, router, HTTP, async, and signals flows
 - `[~]` add end-to-end and release-confidence exercises across user journeys, accessibility assertions, and SSR smoke checks
 - `[~]` add accessibility review exercises
-- `[ ]` add SSR, prerender, and hydration debugging exercises
-- `[ ]` scaffold the platform-focused application slice with SSR, transfer state, and browser-server boundary examples
+- `[x]` add SSR, prerender, and hydration debugging exercises
+- `[>]` scaffold the platform-focused application slice with SSR, transfer state, and browser-server boundary examples
 
 ### Supporting Scope
 

@@ -26,3 +26,5 @@ One likely mistake is assuming SSR success means hydration is already correct. E
 ## Verification
 
 Write a short SSR-planning note with five parts: route goal, rendering choice, browser-only boundary, hydration risk, and retest. A reviewer should be able to follow the reasoning without seeing the implementation.
+
+When you are ready to move from planning to code, apply that note to [exercises/09-ssr/README.md](../../../../exercises/09-ssr/README.md).

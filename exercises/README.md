@@ -24,9 +24,10 @@ All current exercise sets are part of the root runnable-workspace baseline, so `
 | [06 Testing](06-testing/README.md) | Module 16 | Vitest scope decisions, TestBed setup, router and HTTP collaboration, component tests | `testing-exercise-starter` | `testing-exercise-solution` |
 | [07 End-To-End](07-end-to-end/README.md) | Module 17 | Playwright journey selection, routed browser confidence, release-risk assertions | `end-to-end-exercise-starter` | `end-to-end-exercise-solution` |
 | [08 Accessibility](08-accessibility/README.md) | Module 18 | accessible names, focus recovery, routed feedback semantics, high-value UX repairs | `accessibility-exercise-starter` | `accessibility-exercise-solution` |
+| [09 SSR And Hydration](09-ssr/README.md) | Module 19 | render-mode choice, transfer state, browser-only boundaries, hydration-safe UI | `ssr-exercise-starter` | `ssr-exercise-solution` |
 
 ## Notes On Coverage
 
-- The current exercise surface is strongest for Phase 1, Phase 2, and the opening Phase 4 quality modules.
+- The current exercise surface is strongest for Phase 1, Phase 2, and the opening Phase 4 quality and SSR modules.
 - Phase 3 practice currently flows through the module content plus the shared [debugging and profiling lab](../course/labs/03-debugging-and-profiling/README.md) while the next checkpoint app is still in planning.
 - Checkpoint app work lives in [../apps/README.md](../apps/README.md) when you need a larger integration surface than an isolated exercise pair.

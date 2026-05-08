@@ -2,6 +2,8 @@
 
 This is the planned Phase 4 Angular 21 platform application slice for SSR, hydration, accessibility, delivery, and production-facing platform concerns. It is not scaffolded yet. This README defines the intended teaching surface so the Phase 4 modules can accumulate against one future runnable app.
 
+The first runnable precursor for this app now lives at [exercises/09-ssr/README.md](../../exercises/09-ssr/README.md). That exercise isolates the initial catalog, detail, and browser-boundary slice before the broader platform app is scaffolded.
+
 ## Teaching Goals
 
 - compare CSR, prerendering, and SSR decisions using one real route surface

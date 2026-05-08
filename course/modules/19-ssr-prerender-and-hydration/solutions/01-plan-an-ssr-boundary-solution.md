@@ -17,3 +17,5 @@ Depending on the app, a valid first slice could focus more on a public listing r
 ## Angular-Specific Judgment
 
 Angular SSR becomes teachable when the server and browser each have visible responsibilities. Good plans make rendering mode, transfer state, and hydration risk explicit so the learner can debug real platform behavior instead of memorizing infrastructure steps.
+
+The runnable follow-up for this plan now lives at [exercises/09-ssr/README.md](../../../../exercises/09-ssr/README.md).

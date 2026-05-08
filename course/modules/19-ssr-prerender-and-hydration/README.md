@@ -18,11 +18,11 @@ This module treats server rendering as a practical boundary problem, not as an o
 
 ## Exercise
 
-Review a planned platform route and describe which parts should be prerendered, which should stay dynamic on the server, which logic must wait for the browser, and where hydration could fail if the boundaries stay unclear.
+Complete [exercises/09-ssr/README.md](../../../exercises/09-ssr/README.md) by repairing a small SSR detail route. The target surface keeps the catalog index prerendered, the detail route server-rendered, and the browser-only saved note behind a hydration-safe boundary.
 
 ## Shared Surface
 
-Use [apps/phase-4-platform/README.md](../../../apps/phase-4-platform/README.md) as the future runnable destination for this module. Its catalog, detail, and account surfaces are intended to make server rendering, hydration, metadata, and browser-only behavior visible in one app slice.
+Use [exercises/09-ssr/README.md](../../../exercises/09-ssr/README.md) as the first runnable destination for this module, and [apps/phase-4-platform/README.md](../../../apps/phase-4-platform/README.md) as the broader future app surface it previews. Together they make render mode, transfer state, hydration-sensitive browser state, and browser-only boundaries concrete before the full platform slice is scaffolded.
 
 ## Completion Checklist
 

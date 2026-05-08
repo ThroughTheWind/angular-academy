@@ -5,6 +5,7 @@ import process from 'node:process';
 const rootDir = process.cwd();
 const modulesDir = path.join(rootDir, 'course', 'modules');
 const appsDir = path.join(rootDir, 'apps');
+const exercisesDir = path.join(rootDir, 'exercises');
 const requiredEntries = ['module.yaml', 'README.md', 'lessons', 'exercises', 'solutions', 'notes'];
 const requiredNotesFiles = ['completion-checklist.md'];
 const minimumMarkdownCounts = {
@@ -102,6 +103,23 @@ const requiredTradeoffCoverage = {
     },
   ],
 };
+const requiredRunnableExerciseLinks = {
+  '02-components-and-templates': ['01-components'],
+  '03-bindings-and-control-flow': ['01-components'],
+  '04-styling-and-ui-structure': ['01-components'],
+  '06-dependency-injection-and-services': ['02-services'],
+  '07-http-and-data-access': ['03-http'],
+  '08-forms': ['04-forms'],
+  '09-routing': ['05-routing'],
+  '16-angular-testing-foundations': ['06-testing'],
+  '17-end-to-end-and-quality-automation': ['07-end-to-end'],
+  '18-accessibility-and-ux-quality': ['08-accessibility'],
+  '19-ssr-prerender-and-hydration': ['09-ssr'],
+};
+
+function toPosixPath(filePath) {
+  return filePath.split(path.sep).join('/');
+}
 
 function extractYamlScalar(yamlText, key) {
   const match = yamlText.match(new RegExp(`^${key}:\s*(.+)$`, 'm'));
@@ -194,7 +212,56 @@ async function validateTradeoffCoverage(modulePath, moduleName) {
   return issues;
 }
 
-async function validateModule(modulePath, moduleName, moduleIndexByName, availableCheckpoints) {
+async function validateRunnableExerciseLinks(
+  modulePath,
+  moduleName,
+  availableExerciseSets,
+) {
+  const expectedExerciseSets = requiredRunnableExerciseLinks[moduleName];
+
+  if (!expectedExerciseSets) {
+    return [];
+  }
+
+  let readmeText;
+
+  try {
+    readmeText = await readFile(path.join(modulePath, 'README.md'), 'utf8');
+  } catch {
+    return [`${moduleName}: unable to read README.md for runnable exercise link validation`];
+  }
+
+  const issues = [];
+
+  for (const exerciseSetName of expectedExerciseSets) {
+    if (!availableExerciseSets.has(exerciseSetName)) {
+      issues.push(
+        `${moduleName}: validator expects runnable exercise set ${exerciseSetName} but it does not exist under exercises/`,
+      );
+      continue;
+    }
+
+    const relativeExerciseReadmePath = toPosixPath(
+      path.relative(modulePath, path.join(exercisesDir, exerciseSetName, 'README.md')),
+    );
+
+    if (!readmeText.includes(`](${relativeExerciseReadmePath})`)) {
+      issues.push(
+        `${moduleName}: README.md must link runnable exercise set ${relativeExerciseReadmePath}`,
+      );
+    }
+  }
+
+  return issues;
+}
+
+async function validateModule(
+  modulePath,
+  moduleName,
+  moduleIndexByName,
+  availableCheckpoints,
+  availableExerciseSets,
+) {
   const issues = [];
   let configuredExerciseCount = null;
 
@@ -282,6 +349,7 @@ async function validateModule(modulePath, moduleName, moduleIndexByName, availab
   }
 
   issues.push(...(await validateTradeoffCoverage(modulePath, moduleName)));
+  issues.push(...(await validateRunnableExerciseLinks(modulePath, moduleName, availableExerciseSets)));
 
   return issues;
 }
@@ -297,6 +365,10 @@ async function main() {
   const availableCheckpoints = new Set(
     appEntries.filter((entry) => entry.isDirectory()).map((entry) => entry.name),
   );
+  const exerciseEntries = await readdir(exercisesDir, { withFileTypes: true });
+  const availableExerciseSets = new Set(
+    exerciseEntries.filter((entry) => entry.isDirectory()).map((entry) => entry.name),
+  );
 
   if (moduleDirs.length === 0) {
     console.error('No course modules found.');
@@ -308,7 +380,15 @@ async function main() {
 
   for (const moduleName of moduleDirs) {
     const modulePath = path.join(modulesDir, moduleName);
-    issues.push(...(await validateModule(modulePath, moduleName, moduleIndexByName, availableCheckpoints)));
+    issues.push(
+      ...(await validateModule(
+        modulePath,
+        moduleName,
+        moduleIndexByName,
+        availableCheckpoints,
+        availableExerciseSets,
+      )),
+    );
   }
 
   if (issues.length > 0) {
