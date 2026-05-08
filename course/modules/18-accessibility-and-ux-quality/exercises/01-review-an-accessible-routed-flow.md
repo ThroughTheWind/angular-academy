@@ -26,3 +26,5 @@ One likely mistake is seeing visible success and error messages and assuming the
 ## Verification
 
 Write a short accessibility review note with five parts: user path, structural checks, interaction checks, feedback checks, and repair plan. A reviewer should be able to follow the reasoning without seeing the implementation.
+
+When you are ready to move from planning to code, apply that note to [exercises/08-accessibility/README.md](../../../../exercises/08-accessibility/README.md).

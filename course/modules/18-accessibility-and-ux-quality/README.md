@@ -18,11 +18,11 @@ This module treats accessibility and UX quality as part of Angular feature owner
 
 ## Exercise
 
-Review a routed CRUD feature and describe how you would check semantic structure, focus movement, keyboard behavior, and async feedback quality. Explain which issues belong to the component template, which belong to routing or state transitions, and which fixes should happen before any formal audit tooling is introduced.
+Complete [exercises/08-accessibility/README.md](../../../exercises/08-accessibility/README.md) by repairing a small routed accessibility slice on the Phase 2 CRUD surface. The target flow stays focused on contextual action names, focus recovery after invalid submit, and meaningful routed feedback before any formal audit tooling is introduced.
 
 ## Shared Surface
 
-Use [apps/phase-2-crud/README.md](../../../apps/phase-2-crud/README.md) as the first runnable destination for this module. Its routed detail and editor flows, validation surfaces, and guarded navigation provide a credible accessibility review surface before the later platform app arrives.
+Use [exercises/08-accessibility/README.md](../../../exercises/08-accessibility/README.md) as the first runnable destination for this module, and [apps/phase-2-crud/README.md](../../../apps/phase-2-crud/README.md) as the broader feature surface it draws from. Together they provide routed detail and editor flows, validation surfaces, and guarded navigation before the later platform app arrives.
 
 ## Completion Checklist
 

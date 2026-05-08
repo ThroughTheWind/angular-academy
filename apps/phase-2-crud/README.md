@@ -31,4 +31,5 @@ This checkpoint intentionally keeps writes local after the initial HTTP load. Th
 - add a real write API when the later HTTP and RxJS phases need async mutation flows
 - expand direct app coverage after the first Vitest foundation slice in [exercises/06-testing/README.md](../../exercises/06-testing/README.md) proves the boundary choices
 - expand browser-level release confidence through [exercises/07-end-to-end/README.md](../../exercises/07-end-to-end/README.md) before adding direct Playwright coverage to this app
+- expand routed accessibility review coverage through [exercises/08-accessibility/README.md](../../exercises/08-accessibility/README.md) before adding broader audit tooling to this app
 - decide whether later phases should persist the coordinator-access flag in route or app state

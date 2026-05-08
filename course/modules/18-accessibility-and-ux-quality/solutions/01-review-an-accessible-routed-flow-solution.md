@@ -17,3 +17,5 @@ Depending on the feature, a valid review could prioritize form recovery, route-h
 ## Angular-Specific Judgment
 
 Angular features already own templates, routing, conditional rendering, and async feedback. Good accessibility work attaches directly to those surfaces. It should not wait for a separate final audit to reveal problems that the feature boundary could have prevented much earlier.
+
+The runnable follow-up for this review now lives at [exercises/08-accessibility/README.md](../../../../exercises/08-accessibility/README.md).
