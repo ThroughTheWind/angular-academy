@@ -81,4 +81,4 @@ Use `docs/IMPLEMENTATION_BACKLOG.md` to track the current execution slice, miles
 
 Use `docs/MODULE_WORKFLOW.md` for the step-by-step process of turning a module idea into a validated repository artifact.
 
-Use `docs/EXERCISE_WORKFLOW.md` for runnable or brief-only exercise creation, `docs/PHASE_RELEASE_CHECKLIST.md` before closing a milestone, `docs/PERFORMANCE_REVIEW_CHECKLIST.md` when a sample app is meant to teach rendering or bundle tradeoffs, `docs/TESTING_BASELINE.md` when adding or reviewing automated tests, and `docs/VERSION_DRIFT_REVIEW.md` when Angular version changes may affect course accuracy.
+Use `docs/EXERCISE_WORKFLOW.md` for runnable or brief-only exercise creation, `docs/PHASE_RELEASE_CHECKLIST.md` before closing a milestone, `docs/PERFORMANCE_REVIEW_CHECKLIST.md` when a sample app is meant to teach rendering or bundle tradeoffs, `docs/TESTING_BASELINE.md` when adding or reviewing automated tests, `docs/PRODUCTION_ACCEPTANCE_CHECKS.md` when a platform-facing example must teach accessibility, SSR, performance, or localization quality, and `docs/VERSION_DRIFT_REVIEW.md` when Angular version changes may affect course accuracy.

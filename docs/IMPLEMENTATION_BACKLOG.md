@@ -197,10 +197,10 @@ Goal: teach the production-facing Angular surface, including testing layers, ren
 
 - `[x]` create `16-angular-testing-foundations`
 - `[x]` create `17-end-to-end-and-quality-automation`
-- `[ ]` create `18-accessibility-and-ux-quality`
-- `[ ]` create `19-ssr-prerender-and-hydration`
-- `[ ]` create `20-auth-and-application-security`
-- `[ ]` create `21-delivery-pwa-and-operations`
+- `[x]` create `18-accessibility-and-ux-quality`
+- `[x]` create `19-ssr-prerender-and-hydration`
+- `[x]` create `20-auth-and-application-security`
+- `[>]` create `21-delivery-pwa-and-operations`
 - `[ ]` create `22-i18n-and-localization`
 
 ### Exercises And Apps
@@ -215,7 +215,8 @@ Goal: teach the production-facing Angular surface, including testing layers, ren
 
 - `[x]` document the default testing baseline: Vitest for unit and component coverage, Playwright for end-to-end coverage
 - `[ ]` extend CI to run unit and component tests plus end-to-end smoke coverage once testing modules land
-- `[ ]` define accessibility, SSR, performance, and localization acceptance checks for production-facing examples
+- `[x]` define the phase 4 platform app scope so SSR and hydration modules have a concrete future runnable surface
+- `[x]` define accessibility, SSR, performance, and localization acceptance checks for production-facing examples
 
 Exit criteria:
 
@@ -285,16 +286,16 @@ These run across milestones and should be advanced in small slices.
 
 Use this queue for immediate implementation unless a blocking issue appears.
 
-1. `[x]` split testing coverage into foundations and end-to-end quality automation modules
-2. `[x]` expand curriculum coverage for SSR, performance, localization, and Angular-specific platform features
-3. `[x]` create module `11-change-detection`
-4. `[x]` create module `12-rxjs-foundations`
-5. `[x]` add a shared debugging and profiling lab for modules `10` and `11`
-6. `[x]` define the phase 3 performance app scope and profiling checklist
-7. `[x]` create module `13-rxjs-advanced`
-8. `[x]` create module `14-signals-and-rxjs-interop`
-9. `[x]` create module `15-performance`
-10. `[x]` add validation for required tradeoff coverage in change-detection, RxJS, signals, and performance modules
+1. `[x]` create module `18-accessibility-and-ux-quality`
+2. `[x]` define the phase 4 platform app scope
+3. `[x]` create module `19-ssr-prerender-and-hydration`
+4. `[x]` add production acceptance checks for platform-facing examples
+5. `[x]` create module `20-auth-and-application-security`
+6. `[>]` create module `21-delivery-pwa-and-operations`
+7. `[ ]` create module `22-i18n-and-localization`
+8. `[ ]` add the first testing exercise slice across unit, component, router, HTTP, async, and signals coverage
+9. `[ ]` add the first end-to-end and release-confidence exercise slice
+10. `[ ]` scaffold the platform-focused application slice with SSR, transfer state, and browser-server boundary examples
 
 ## Blockers And Risk Rules
 
