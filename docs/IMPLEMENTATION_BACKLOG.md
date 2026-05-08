@@ -195,8 +195,8 @@ Goal: teach the production-facing Angular surface, including testing layers, ren
 
 ### Modules
 
-- `[ ]` create `16-angular-testing-foundations`
-- `[ ]` create `17-end-to-end-and-quality-automation`
+- `[x]` create `16-angular-testing-foundations`
+- `[x]` create `17-end-to-end-and-quality-automation`
 - `[ ]` create `18-accessibility-and-ux-quality`
 - `[ ]` create `19-ssr-prerender-and-hydration`
 - `[ ]` create `20-auth-and-application-security`
@@ -213,7 +213,7 @@ Goal: teach the production-facing Angular surface, including testing layers, ren
 
 ### Supporting Scope
 
-- `[ ]` document the default testing baseline: Vitest for unit and component coverage, Playwright for end-to-end coverage
+- `[x]` document the default testing baseline: Vitest for unit and component coverage, Playwright for end-to-end coverage
 - `[ ]` extend CI to run unit and component tests plus end-to-end smoke coverage once testing modules land
 - `[ ]` define accessibility, SSR, performance, and localization acceptance checks for production-facing examples
 
@@ -294,7 +294,7 @@ Use this queue for immediate implementation unless a blocking issue appears.
 7. `[x]` create module `13-rxjs-advanced`
 8. `[x]` create module `14-signals-and-rxjs-interop`
 9. `[x]` create module `15-performance`
-10. `[>]` add validation for required tradeoff coverage in change-detection, RxJS, signals, and performance modules
+10. `[x]` add validation for required tradeoff coverage in change-detection, RxJS, signals, and performance modules
 
 ## Blockers And Risk Rules
 
