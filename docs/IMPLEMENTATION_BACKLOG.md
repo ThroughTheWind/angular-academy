@@ -34,6 +34,7 @@ Use these rules to keep implementation moving cleanly end to end:
 3. Keep work sliced vertically: docs, lesson artifacts, exercise surface, and validation should move together.
 4. Avoid speculative abstractions in `packages/` until at least two real consumers justify them.
 5. Treat Angular 21 as the default baseline unless a task explicitly teaches migration or compatibility.
+6. Keep Angular-specific platform coverage explicit: do not collapse testing layers, SSR modes, or performance tradeoffs into catch-all module titles.
 
 ## Definition Of Done
 
@@ -163,7 +164,7 @@ Goal: teach the Angular topics that separate intermediate developers from strong
 ### Modules
 
 - `[x]` create `10-lifecycle-and-debugging`
-- `[ ]` create `11-change-detection`
+- `[x]` create `11-change-detection`
 - `[ ]` create `12-rxjs-foundations`
 - `[ ]` create `13-rxjs-advanced`
 - `[ ]` create `14-signals-and-rxjs-interop`
@@ -171,51 +172,56 @@ Goal: teach the Angular topics that separate intermediate developers from strong
 
 ### Exercises And Apps
 
-- `[ ]` add a debugging and lifecycle lab
+- `[x]` add a shared debugging, lifecycle, and profiling lab for modules `10` and `11`
 - `[ ]` add an RxJS operator and cancellation exercise set
 - `[ ]` add a signals versus RxJS decision exercise set
 - `[ ]` scaffold the phase 3 dashboard or real-time app
 
 ### Supporting Scope
 
-- `[ ]` add validation for required tradeoff coverage in change-detection, RxJS, and signals modules
-- `[ ]` add a performance review checklist for sample apps
+- `[ ]` add validation for required tradeoff coverage in change-detection, RxJS, signals, and performance modules
+- `[ ]` add a profiling, bundle-analysis, and rendering-review checklist for sample apps
 
 Exit criteria:
 
 - modules `10` through `15` are complete
 - the course clearly teaches change detection, RxJS, signals, and performance as first-class topics
-- the phase 3 app includes profiling and rendering-cost discussions
+- the phase 3 app includes profiling, rendering-cost, and bundle-shaping discussions
 
-## Milestone 4: Platform And Delivery Delivery
+## Milestone 4: Platform And Delivery
 
-Goal: teach the production-facing Angular surface.
+Goal: teach the production-facing Angular surface, including testing layers, rendering delivery, and platform operations.
 
 ### Modules
 
-- `[ ]` create `16-testing`
-- `[ ]` create `17-accessibility-and-ux-quality`
-- `[ ]` create `18-ssr-and-hydration`
-- `[ ]` create `19-auth-and-application-security`
-- `[ ]` create `20-delivery-and-operations`
+- `[ ]` create `16-angular-testing-foundations`
+- `[ ]` create `17-end-to-end-and-quality-automation`
+- `[ ]` create `18-accessibility-and-ux-quality`
+- `[ ]` create `19-ssr-prerender-and-hydration`
+- `[ ]` create `20-auth-and-application-security`
+- `[ ]` create `21-delivery-pwa-and-operations`
+- `[ ]` create `22-i18n-and-localization`
 
 ### Exercises And Apps
 
-- `[ ]` add testing exercises across units, components, and async flows
+- `[ ]` add testing exercises across unit, component, router, HTTP, async, and signals flows
+- `[ ]` add end-to-end and release-confidence exercises across user journeys, accessibility assertions, and SSR smoke checks
 - `[ ]` add accessibility review exercises
-- `[ ]` add SSR and hydration debugging exercises
-- `[ ]` scaffold the platform-focused application slice with SSR enabled
+- `[ ]` add SSR, prerender, and hydration debugging exercises
+- `[ ]` scaffold the platform-focused application slice with SSR, transfer state, and browser-server boundary examples
 
 ### Supporting Scope
 
-- `[ ]` extend CI to build at least one Angular app once the first runnable app exists
-- `[ ]` define accessibility and SSR acceptance checks for production-facing examples
+- `[ ]` document the default testing baseline: Vitest for unit and component coverage, Playwright for end-to-end coverage
+- `[ ]` extend CI to run unit and component tests plus end-to-end smoke coverage once testing modules land
+- `[ ]` define accessibility, SSR, performance, and localization acceptance checks for production-facing examples
 
 Exit criteria:
 
-- modules `16` through `20` are complete
-- SSR and hydration are taught as practical production concerns, not as optional trivia
-- testing, accessibility, auth, and deployment concerns appear in runnable examples
+- modules `16` through `22` are complete
+- testing clearly distinguishes unit, component, integration, and end-to-end coverage
+- SSR, prerendering, and hydration are taught as practical production concerns, not as optional trivia
+- accessibility, auth, localization, and delivery concerns appear in runnable examples
 
 ## Milestone 5: Senior And Master-Level Delivery
 
@@ -223,11 +229,11 @@ Goal: finish the path from capable Angular developer to senior-level architectur
 
 ### Modules
 
-- `[ ]` create `21-state-management-tradeoffs`
-- `[ ]` create `22-library-design`
-- `[ ]` create `23-migrations-and-upgrades`
-- `[ ]` create `24-observability-and-budgeting`
-- `[ ]` create `25-enterprise-capstone`
+- `[ ]` create `23-state-management-tradeoffs`
+- `[ ]` create `24-library-design-and-cdk`
+- `[ ]` create `25-migrations-and-upgrades`
+- `[ ]` create `26-observability-and-budgeting`
+- `[ ]` create `27-enterprise-capstone`
 
 ### Exercises And Apps
 
@@ -239,12 +245,12 @@ Goal: finish the path from capable Angular developer to senior-level architectur
 ### Supporting Scope
 
 - `[ ]` define capstone review criteria
-- `[ ]` add contributor guidance for advanced architecture lessons and tradeoff-driven content
+- `[ ]` add contributor guidance for advanced architecture, Angular CDK, and tradeoff-driven content
 
 Exit criteria:
 
-- modules `21` through `25` are complete
-- the capstone combines routing, forms, RxJS, signals, SSR, testing, and performance review
+- modules `23` through `27` are complete
+- the capstone combines routing, forms, RxJS, signals, SSR, testing, localization, and performance review
 - the repository teaches not only APIs, but also operational and architectural decision-making
 
 ## Cross-Cutting Workstreams
@@ -258,6 +264,8 @@ These run across milestones and should be advanced in small slices.
 - `[x]` validate required lesson and exercise counts per module
 - `[x]` validate runnable exercise projects once starter apps exist
 - `[x]` validate checkpoint app build health in CI
+- `[ ]` validate testing-layer expectations once testing modules land
+- `[ ]` validate SSR, prerender, and production acceptance criteria once platform modules land
 
 ### Author Workflow
 
@@ -276,20 +284,22 @@ These run across milestones and should be advanced in small slices.
 
 Use this queue for immediate implementation unless a blocking issue appears.
 
-1. `[x]` add a services and DI exercise set
-2. `[x]` add an HTTP and data-access exercise set
-3. `[x]` add a forms exercise set
-4. `[x]` add a routing exercise set
-5. `[x]` scaffold the phase 2 CRUD checkpoint app
-6. `[x]` add validation for module prerequisites and checkpoint references
-7. `[x]` extend root validation to the new phase 2 runnable exercise packages when they exist
-8. `[x]` create module `10-lifecycle-and-debugging`
-9. `[>]` create module `11-change-detection`
-10. `[>]` create module `12-rxjs-foundations`
+1. `[x]` split testing coverage into foundations and end-to-end quality automation modules
+2. `[x]` expand curriculum coverage for SSR, performance, localization, and Angular-specific platform features
+3. `[x]` create module `11-change-detection`
+4. `[>]` create module `12-rxjs-foundations`
+5. `[x]` add a shared debugging and profiling lab for modules `10` and `11`
+6. `[>]` define the phase 3 performance app scope and profiling checklist
+7. `[>]` create module `16-angular-testing-foundations`
+8. `[>]` create module `17-end-to-end-and-quality-automation`
+9. `[>]` create module `19-ssr-prerender-and-hydration`
+10. `[>]` create module `22-i18n-and-localization`
 
 ## Blockers And Risk Rules
 
 - If Angular version guidance changes, update the version baseline before adding more code samples.
 - If a module starts drifting into multiple major topics, split it before adding exercises.
+- If testing guidance starts mixing unit, component, integration, and end-to-end concerns, split the learning surface before adding more artifacts.
 - If a sample app requires shared code too early, duplicate first and abstract later.
+- If SSR coverage lacks real hydration failure modes, add the debugging lab before expanding more platform content.
 - If the validator becomes noisy, fix the rules before expanding it further.

@@ -20,6 +20,10 @@ This module opens Phase 3 by treating debugging as an engineering discipline ins
 
 Review a routed feature with a lifecycle-timed regression and explain how you would reproduce the bug, isolate the relevant lifecycle boundary, propose the smallest responsible fix, and verify that the regression is actually gone.
 
+## Shared Lab
+
+Continue into the shared [Phase 3 debugging and profiling lab](../../labs/03-debugging-and-profiling/README.md) to connect lifecycle reasoning with rendering diagnostics before moving deeper into change detection.
+
 ## Completion Checklist
 
 See `notes/completion-checklist.md` before moving into change detection.

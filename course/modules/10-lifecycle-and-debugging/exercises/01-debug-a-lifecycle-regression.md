@@ -26,3 +26,7 @@ One likely mistake is changing service logic because duplicate network activity 
 ## Verification
 
 Write a short debugging note with five parts: symptom, hypothesis, evidence, fix, and retest. A reviewer should be able to follow your reasoning without seeing the implementation.
+
+## Shared Lab Follow-Up
+
+Continue into the shared [Phase 3 debugging and profiling lab](../../../labs/03-debugging-and-profiling/README.md). That lab reuses the same investigative discipline, but adds render-cost evidence and profiling decisions so you can separate lifecycle bugs from change-detection cost.
