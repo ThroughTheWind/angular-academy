@@ -22,7 +22,7 @@ Plan the first localized slice for the future platform app. Define which catalog
 
 ## Shared Surface
 
-Use [apps/phase-4-platform/README.md](../../../apps/phase-4-platform/README.md) as the future runnable destination for this module. Its public catalog, detail route, and auth-aware account route provide enough surface to teach translated copy, metadata ownership, locale-aware formatting, and locale persistence without inventing a separate example app.
+Use [apps/phase-4-platform/README.md](../../../apps/phase-4-platform/README.md) as the runnable destination for this module. Its public catalog, detail route, and auth-aware account route provide enough surface to teach translated copy, metadata ownership, locale-aware formatting, and locale persistence without inventing a separate example app.
 
 ## Completion Checklist
 

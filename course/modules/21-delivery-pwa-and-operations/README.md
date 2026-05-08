@@ -22,7 +22,7 @@ Plan the first delivery slice for the future platform app. Decide whether servic
 
 ## Shared Surface
 
-Use [apps/phase-4-platform/README.md](../../../apps/phase-4-platform/README.md) as the future runnable destination for this module. Its public catalog routes, auth-aware account route, and SSR-sensitive delivery surface make it a credible place to teach caching, runtime config, and release-flow decisions without inventing a separate deployment-only example.
+Use [apps/phase-4-platform/README.md](../../../apps/phase-4-platform/README.md) as the runnable destination for this module. Its public catalog routes, auth-aware account route, and SSR-sensitive delivery surface make it a credible place to teach caching, runtime config, and release-flow decisions without inventing a separate deployment-only example.
 
 ## Completion Checklist
 

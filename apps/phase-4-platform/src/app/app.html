@@ -1,0 +1,48 @@
+<a class="skip-link" href="#platform-content">{{ preferences.copy().skipToContent }}</a>
+
+<div class="shell">
+  <header class="shell__header">
+    <div class="shell__intro">
+      <p class="shell__eyebrow">{{ preferences.copy().shellEyebrow }}</p>
+      <h1>{{ preferences.copy().shellTitle }}</h1>
+      <p class="shell__summary">{{ preferences.copy().shellSummary }}</p>
+    </div>
+
+    <div class="shell__controls">
+      <label class="shell__control">
+        <span>{{ preferences.copy().localeLabel }}</span>
+        <select [value]="preferences.locale()" (change)="changeLocale($any($event.target).value)">
+          @for (option of preferences.localeOptions; track option.value) {
+            <option [value]="option.value">{{ option.label }}</option>
+          }
+        </select>
+      </label>
+
+      <button type="button" class="shell__session" (click)="toggleSession()">
+        {{ preferences.signedIn() ? preferences.copy().signOut : preferences.copy().signIn }}
+      </button>
+    </div>
+
+    <p class="shell__status" aria-live="polite">
+      {{ preferences.signedIn() ? preferences.copy().sessionSignedIn : preferences.copy().sessionSignedOut }}
+    </p>
+
+    <nav aria-label="Rendering routes" class="shell__nav">
+      <a
+        routerLink="/catalog"
+        routerLinkActive="is-active"
+        [routerLinkActiveOptions]="{ exact: true }"
+      >
+        {{ preferences.copy().navCatalog }}
+      </a>
+      <a routerLink="/catalog/green-tea-mug" routerLinkActive="is-active">
+        {{ preferences.copy().navDetail }}
+      </a>
+      <a routerLink="/account" routerLinkActive="is-active">{{ preferences.copy().navAccount }}</a>
+    </nav>
+  </header>
+
+  <main id="platform-content" class="shell__content">
+    <router-outlet />
+  </main>
+</div>

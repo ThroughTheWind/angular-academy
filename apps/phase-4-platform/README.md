@@ -1,79 +1,45 @@
-# Phase 4 Platform App Scope
+# Phase 4 Platform App
 
-This is the planned Phase 4 Angular 21 platform application slice for SSR, hydration, accessibility, delivery, and production-facing platform concerns. It is not scaffolded yet. This README defines the intended teaching surface so the Phase 4 modules can accumulate against one future runnable app.
-
-The first runnable precursor for this app now lives at [exercises/09-ssr/README.md](../../exercises/09-ssr/README.md). That exercise isolates the initial catalog, detail, and browser-boundary slice before the broader platform app is scaffolded.
+This is the Phase 4 Angular 21 checkpoint application for the production-facing platform slice of the course.
 
 ## Teaching Goals
 
-- compare CSR, prerendering, and SSR decisions using one real route surface
-- make browser-server boundaries explicit instead of hiding them behind generic Angular abstractions
-- expose hydration-sensitive UI so learners can diagnose mismatches instead of talking about hydration only in theory
-- keep accessibility, auth, and delivery concerns attached to real page flows rather than to isolated notes
-- create a platform-facing app slice that later testing and release-confidence work can target cleanly
-
-## Linked Modules
-
-- `18-accessibility-and-ux-quality`
-- `19-ssr-prerender-and-hydration`
-- `20-auth-and-application-security`
-- `21-delivery-pwa-and-operations`
-- `22-i18n-and-localization`
-
-## Proposed Route Shape
-
-- `/catalog` for an indexable, search-friendly listing surface
-- `/catalog/:slug` for a detail route with SEO and hydration-sensitive content
-- `/account` for an auth-aware surface with browser-only concerns that must not leak into server rendering
-- one shared shell that makes navigation, metadata, and accessibility quality visible across routes
+- compare prerendered, server-rendered, and client-rendered routes on one shared shell
+- keep browser-only session and preference state behind explicit SSR-safe boundaries
+- make route-level metadata, runtime config, and locale-aware formatting visible in a real app surface
+- give later platform modules one runnable target for accessibility, auth, delivery, and localization work
 
 ## Included Features
 
-- a listing page that can compare prerendering and dynamic SSR tradeoffs
-- a detail route that uses server-loaded content plus client-side interaction after hydration
-- one browser-only feature such as saved preferences or local draft state that must respect server boundaries
-- one metadata and title-management surface that makes SEO ownership explicit
-- one hydration-sensitive interaction or deferred block that can fail in visible ways if boundaries are unclear
-- one auth-aware route where redirects and protected content make server and browser responsibilities visible
+- a prerendered `/catalog` index route with localized labels, formatted prices, and delivery-surface runtime config
+- a server-rendered `/catalog/:slug` detail route with transfer-state-backed data, title ownership, and a browser-only saved-note panel
+- a client-rendered `/account` route that previews protected content through a browser-owned session toggle without pretending the client is the final authority
+- a shared shell with skip navigation, locale selection, and session-state messaging suitable for accessibility review work
 
-## SSR And Browser-Server Boundaries
+## Commands
 
-- use Angular SSR as the base rendering model when this app is scaffolded
-- make it explicit which logic can run on the server, which logic must wait for the browser, and which data can be transferred across the boundary
-- include at least one route where transfer state or equivalent cached bootstrap behavior matters to perceived correctness or speed
-- keep browser globals, client-only persistence, and imperative DOM assumptions out of shared rendering paths unless they are intentionally guarded
-
-## Accessibility And Quality Review Surface
-
-- the main navigation and route transitions should be suitable for accessibility review work from module `18`
-- SSR and hydration behavior should not degrade semantic structure or focus flow silently
-- the app should provide enough production-facing realism that release-confidence and smoke testing can later target it without inventing unrelated complexity
-
-## Acceptance Checks
-
-Use [docs/PRODUCTION_ACCEPTANCE_CHECKS.md](../../docs/PRODUCTION_ACCEPTANCE_CHECKS.md) as the review baseline for this planned app once scaffolding begins. Apply it with special attention to:
-
-- route-level rendering choices and browser-only boundary checks
-- focus movement and semantic consistency across server-rendered and hydrated route transitions
-- performance and bundle decisions that stay proportionate to the actual route bottleneck
-- localization-sensitive metadata, labels, and route content once module `22-i18n-and-localization` lands
+- Start: `pnpm start`
+- Build: `pnpm build`
+- Serve built SSR output: `pnpm serve:ssr`
 
 ## Scope Notes
 
-This app should stay focused on platform-facing Angular concerns. It should not absorb every advanced topic in the repository. State-management experiments, enterprise architecture tradeoffs, and capstone-level complexity belong to later phases unless they are required only as narrow support for this surface.
+This scaffold is intentionally smaller than a full product. It exists to make platform-facing Angular concerns teachable without burying them under unrelated architecture. The auth flow is a browser-side preview, not a full identity implementation, and the locale picker is a narrow runtime boundary rather than a complete Angular i18n pipeline.
 
-## Scaffold Readiness Criteria
+Use [exercises/09-ssr/README.md](../../exercises/09-ssr/README.md) when you want the smaller isolated SSR lab first. Use this app when the Phase 4 modules need one shared runnable surface.
 
-Do not scaffold this app until all of the following are true:
+## Acceptance Checks
 
-- module `19-ssr-prerender-and-hydration` has enough concrete guidance to shape route and data boundaries
-- the repository has explicit acceptance checks for SSR, accessibility, and production-facing review concerns
-- the planned routes and browser-only surfaces are stable enough that the first scaffold will not be thrown away immediately
-- the team can explain which parts of the app exist to teach SSR and hydration and which parts exist only to support that goal
+Use [docs/PRODUCTION_ACCEPTANCE_CHECKS.md](../../docs/PRODUCTION_ACCEPTANCE_CHECKS.md) as the review baseline for this app, with special attention to:
+
+- route-level render choices across `/catalog`, `/catalog/:slug`, and `/account`
+- browser-only session and saved-note state staying out of the shared server HTML
+- focus, semantics, and route messaging in the shared shell
+- localized labels, navigation, and formatting ownership on the catalog and account routes
 
 ## Follow-up Tasks
 
-- decide whether the index route should be fully prerendered, SSR-only, or support both for comparison
-- define one server-loaded data contract and one browser-only persistence concern
-- decide which route should intentionally expose a hydration-sensitive interaction for debugging exercises
-- add the runnable app once the Phase 4 modules and acceptance checks are strong enough to justify it
+- add a real auth guard and interceptor slice once module `20-auth-and-application-security` moves from planning into runnable implementation work
+- decide whether service worker support or caching headers belong in this sample before module `21-delivery-pwa-and-operations` grows deeper runtime behavior
+- choose whether localization should stay runtime-driven here or gain an explicit Angular i18n extraction path for module `22-i18n-and-localization`
+- add targeted smoke or end-to-end coverage once the broader Phase 4 review path is ready

@@ -26,6 +26,13 @@ Checkpoint apps are the integration surfaces for the course. Use them after a bl
 - Commands: `pnpm --filter phase-2-crud start`, `pnpm --filter phase-2-crud build`
 - Follow-up practice: the testing, end-to-end, and accessibility exercise sets extend this feature surface rather than introducing a separate app.
 
+### [Phase 4 Platform App](phase-4-platform/README.md)
+
+- Best after the Phase 4 platform-facing modules covering accessibility, SSR, hydration, authentication, delivery, and localization.
+- Focus: route-level render choices, browser-only session boundaries, public runtime config, and locale-aware catalog and account surfaces.
+- Package: `phase-4-platform`
+- Commands: `pnpm --filter phase-4-platform start`, `pnpm --filter phase-4-platform build`
+
 ## Planned Later
 
 These pages are intentionally discoverable because they define the upcoming teaching surface, but they are not runnable Angular workspaces yet.
@@ -34,10 +41,4 @@ These pages are intentionally discoverable because they define the upcoming teac
 
 - Planned Phase 3 integration surface for lifecycle reasoning, change detection, RxJS, signals, and performance work.
 - Use it as a scope guide while working through the shared [Phase 3 debugging and profiling lab](../course/labs/03-debugging-and-profiling/README.md).
-- Status: planned, not scaffolded.
-
-### [Phase 4 Platform App Scope](phase-4-platform/README.md)
-
-- Planned Phase 4 integration surface for accessibility, SSR, hydration, authentication, delivery, and localization concerns.
-- Use it as a scope guide while working through the later platform-facing modules in [../docs/CURRICULUM.md](../docs/CURRICULUM.md).
 - Status: planned, not scaffolded.

@@ -22,7 +22,7 @@ Complete [exercises/09-ssr/README.md](../../../exercises/09-ssr/README.md) by re
 
 ## Shared Surface
 
-Use [exercises/09-ssr/README.md](../../../exercises/09-ssr/README.md) as the first runnable destination for this module, and [apps/phase-4-platform/README.md](../../../apps/phase-4-platform/README.md) as the broader future app surface it previews. Together they make render mode, transfer state, hydration-sensitive browser state, and browser-only boundaries concrete before the full platform slice is scaffolded.
+Use [exercises/09-ssr/README.md](../../../exercises/09-ssr/README.md) as the first runnable destination for this module, and [apps/phase-4-platform/README.md](../../../apps/phase-4-platform/README.md) as the broader checkpoint app surface it grows into. Together they make render mode, transfer state, hydration-sensitive browser state, and browser-only boundaries concrete before the later platform modules add more delivery and auth behavior.
 
 ## Completion Checklist
 

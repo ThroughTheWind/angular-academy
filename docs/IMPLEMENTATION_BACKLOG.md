@@ -209,12 +209,12 @@ Goal: teach the production-facing Angular surface, including testing layers, ren
 - `[~]` add end-to-end and release-confidence exercises across user journeys, accessibility assertions, and SSR smoke checks
 - `[~]` add accessibility review exercises
 - `[x]` add SSR, prerender, and hydration debugging exercises
-- `[>]` scaffold the platform-focused application slice with SSR, transfer state, and browser-server boundary examples
+- `[x]` scaffold the platform-focused application slice with SSR, transfer state, and browser-server boundary examples
 
 ### Supporting Scope
 
 - `[x]` document the default testing baseline: Vitest for unit and component coverage, Playwright for end-to-end coverage
-- `[ ]` extend CI to run unit and component tests plus end-to-end smoke coverage once testing modules land
+- `[>]` extend CI to run unit and component tests plus end-to-end smoke coverage once testing modules land
 - `[x]` define the phase 4 platform app scope so SSR and hydration modules have a concrete future runnable surface
 - `[x]` define accessibility, SSR, performance, and localization acceptance checks for production-facing examples
 

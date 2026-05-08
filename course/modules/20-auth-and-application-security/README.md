@@ -22,7 +22,7 @@ Plan the first secure account slice for the future platform app. Define where au
 
 ## Shared Surface
 
-Use [apps/phase-4-platform/README.md](../../../apps/phase-4-platform/README.md) as the future runnable destination for this module. Its public catalog routes and auth-aware account route are intended to make login state, unauthorized navigation, SSR-safe boundaries, and security ownership visible in one app slice.
+Use [apps/phase-4-platform/README.md](../../../apps/phase-4-platform/README.md) as the runnable destination for this module. Its public catalog routes and auth-aware account route make login state, protected content previews, SSR-safe boundaries, and security ownership visible in one app slice.
 
 ## Completion Checklist
 
