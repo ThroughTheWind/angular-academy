@@ -38,4 +38,4 @@ The starter intentionally keeps the HTTP request, inline API-to-UI mapping, and 
 
 ## Validation Notes
 
-This repository's root validator does not include this exercise pair yet. Use the package build commands above to validate it until phase 2 runnable-workspace validation is expanded.
+This exercise pair is part of the root runnable-workspace baseline. Root validation now builds both packages as part of `pnpm validate`.

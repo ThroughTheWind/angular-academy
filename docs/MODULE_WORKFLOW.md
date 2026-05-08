@@ -60,9 +60,14 @@ Use these rules while authoring:
 
 When a new module becomes real, update the surrounding discovery docs as needed:
 
+- `README.md` when the learner entry flow changes materially
+- `docs/README.md`
 - `docs/CURRICULUM.md`
 - `docs/LEARNING_PATHS.md`
 - `docs/IMPLEMENTATION_BACKLOG.md`
+- `exercises/README.md` when the module gains a runnable exercise set
+- `apps/README.md` when the module feeds a checkpoint or planned app surface
+- the module `README.md` with an explicit runnable-exercise or app link when one exists
 - related exercise or checkpoint app docs
 
 ## 7. Validate Immediately

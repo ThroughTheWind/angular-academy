@@ -18,7 +18,7 @@ This module turns the early component and template structure work into interacti
 
 ## Exercise
 
-Plan the bindings and control-flow rules for a small task-list or profile-dashboard feature without letting the template become hard to understand.
+Use the shared runnable exercise set in [../../../exercises/01-components/README.md](../../../exercises/01-components/README.md) to decide how bindings and built-in control flow should be distributed across the Phase 1 component split. Keep the template readable while the UI becomes interactive.
 
 ## Completion Checklist
 

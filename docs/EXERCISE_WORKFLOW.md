@@ -70,10 +70,15 @@ If the exercise is not yet included in root validation, note that clearly in the
 
 When an exercise becomes part of the expected learning path, update the relevant docs:
 
+- `README.md` if the learner entry flow changes materially
+- `docs/README.md`
 - `docs/IMPLEMENTATION_BACKLOG.md`
 - module `README.md`
+- `exercises/README.md`
 - exercise set `README.md`
-- checkpoint app docs if the exercise feeds into a checkpoint
+- `apps/README.md` and checkpoint app docs if the exercise feeds into a checkpoint
+
+The related module `README.md` should link the exact runnable exercise set instead of only describing the practice in abstract terms.
 
 ## 8. Declare The Exercise Ready
 

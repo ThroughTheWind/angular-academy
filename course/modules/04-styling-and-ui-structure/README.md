@@ -18,7 +18,7 @@ This module completes the beginner Phase 1 path by teaching how Angular componen
 
 ## Exercise
 
-Plan the styling and layout ownership for a small feature and explain which concerns belong in component styles, shared UI rules, or markup structure.
+Use the shared runnable exercise set in [../../../exercises/01-components/README.md](../../../exercises/01-components/README.md) to tighten style ownership and layout clarity across the same Phase 1 component tree. Treat this as the last structured practice stop before the [Checkpoint Todo app](../../../apps/checkpoint-todo/README.md).
 
 ## Completion Checklist
 

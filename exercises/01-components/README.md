@@ -37,4 +37,4 @@ The starter intentionally keeps filtering, card markup, and action handling in o
 
 ## Validation Notes
 
-This repository's root validator currently checks course-module completeness, not Angular exercise builds. Use the package build commands above to validate this exercise pair until workspace validation is expanded.
+This exercise pair is part of the root runnable-workspace baseline. Root validation now builds both packages as part of `pnpm validate`.

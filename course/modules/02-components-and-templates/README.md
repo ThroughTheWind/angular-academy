@@ -17,7 +17,7 @@ This module deepens the first Angular UI skills by focusing on component decompo
 
 ## Exercise
 
-Refactor a crowded feature description into a parent component and smaller presentational components while preserving clear template structure.
+Use the shared runnable exercise set in [../../../exercises/01-components/README.md](../../../exercises/01-components/README.md) to refactor a crowded view into a parent component and smaller presentational components. For this module, keep the focus on component boundaries and presentational responsibility split before the next modules add heavier binding and styling decisions.
 
 ## Completion Checklist
 
