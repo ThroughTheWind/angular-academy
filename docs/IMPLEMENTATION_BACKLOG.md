@@ -165,10 +165,10 @@ Goal: teach the Angular topics that separate intermediate developers from strong
 
 - `[x]` create `10-lifecycle-and-debugging`
 - `[x]` create `11-change-detection`
-- `[ ]` create `12-rxjs-foundations`
-- `[ ]` create `13-rxjs-advanced`
-- `[ ]` create `14-signals-and-rxjs-interop`
-- `[ ]` create `15-performance`
+- `[x]` create `12-rxjs-foundations`
+- `[x]` create `13-rxjs-advanced`
+- `[x]` create `14-signals-and-rxjs-interop`
+- `[x]` create `15-performance`
 
 ### Exercises And Apps
 
@@ -179,8 +179,9 @@ Goal: teach the Angular topics that separate intermediate developers from strong
 
 ### Supporting Scope
 
+- `[x]` define the phase 3 dashboard app scope and initial profiling checklist so the shared lab can map to a later runnable surface
 - `[ ]` add validation for required tradeoff coverage in change-detection, RxJS, signals, and performance modules
-- `[ ]` add a profiling, bundle-analysis, and rendering-review checklist for sample apps
+- `[x]` add a profiling, bundle-analysis, and rendering-review checklist for sample apps
 
 Exit criteria:
 
@@ -287,13 +288,13 @@ Use this queue for immediate implementation unless a blocking issue appears.
 1. `[x]` split testing coverage into foundations and end-to-end quality automation modules
 2. `[x]` expand curriculum coverage for SSR, performance, localization, and Angular-specific platform features
 3. `[x]` create module `11-change-detection`
-4. `[>]` create module `12-rxjs-foundations`
+4. `[x]` create module `12-rxjs-foundations`
 5. `[x]` add a shared debugging and profiling lab for modules `10` and `11`
-6. `[>]` define the phase 3 performance app scope and profiling checklist
-7. `[>]` create module `16-angular-testing-foundations`
-8. `[>]` create module `17-end-to-end-and-quality-automation`
-9. `[>]` create module `19-ssr-prerender-and-hydration`
-10. `[>]` create module `22-i18n-and-localization`
+6. `[x]` define the phase 3 performance app scope and profiling checklist
+7. `[x]` create module `13-rxjs-advanced`
+8. `[x]` create module `14-signals-and-rxjs-interop`
+9. `[x]` create module `15-performance`
+10. `[>]` add validation for required tradeoff coverage in change-detection, RxJS, signals, and performance modules
 
 ## Blockers And Risk Rules
 

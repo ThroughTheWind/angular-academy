@@ -26,6 +26,82 @@ const requiredYamlKeys = [
   'exercise_count',
   'checkpoint',
 ];
+const requiredTradeoffCoverage = {
+  '11-change-detection': [
+    {
+      description: 'default strategy versus OnPush tradeoff',
+      patterns: [/\bdefault\b/iu, /\bOnPush\b/iu],
+    },
+    {
+      description: 'identity tracking and render-boundary reasoning',
+      patterns: [/\bidentity\b/iu, /\bboundar(?:y|ies)\b/iu],
+    },
+    {
+      description: 'template work versus derived-state placement',
+      patterns: [/\btemplate\b/iu, /\bderived\b/iu],
+    },
+  ],
+  '12-rxjs-foundations': [
+    {
+      description: 'template consumption versus imperative subscription ownership',
+      patterns: [/\bAsyncPipe\b/u, /imperative subscription/iu],
+    },
+    {
+      description: 'cancellation and latest-intent stream rules',
+      patterns: [/\bswitchMap\b/u, /latest intent/iu],
+    },
+    {
+      description: 'subscription lifetime and teardown discipline',
+      patterns: [/\bteardown\b/iu, /\bownership\b/iu],
+    },
+  ],
+  '13-rxjs-advanced': [
+    {
+      description: 'flattening strategy comparison',
+      patterns: [/\bswitchMap\b/u, /\bconcatMap\b/u, /\bexhaustMap\b/u, /\bmergeMap\b/u],
+    },
+    {
+      description: 'concurrency rules such as latest-wins, queueing, and parallel work',
+      patterns: [/latest-wins/iu, /queue/iu, /parallel/iu],
+    },
+    {
+      description: 'error handling, retry, and recovery boundaries',
+      patterns: [/\bretry\b/iu, /\bboundar(?:y|ies)\b/iu],
+    },
+  ],
+  '14-signals-and-rxjs-interop': [
+    {
+      description: 'signals for local and derived state',
+      patterns: [/\bsignal(?:s)?\b/iu, /\blocal\b/iu, /\bderived\b/iu],
+    },
+    {
+      description: 'RxJS for external async workflows',
+      patterns: [/\bRxJS\b/u, /external async/iu],
+    },
+    {
+      description: 'stable interop boundaries using Angular interop helpers',
+      patterns: [/\btoSignal\b/u, /\btoObservable\b/u, /\bboundar(?:y|ies)\b/iu],
+    },
+    {
+      description: 'computed values versus effects',
+      patterns: [/\bcomputed\b/iu, /\beffect(?:s)?\b/iu],
+    },
+  ],
+  '15-performance': [
+    {
+      description: 'profiling before optimization',
+      patterns: [/\bprofil/iu, /\bevidence\b/iu],
+    },
+    {
+      description: 'render-cost versus shipped-code reasoning',
+      patterns: [/\brender\b/iu, /\bbundle\b/iu],
+    },
+    {
+      description: 'lazy loading or deferred rendering tradeoffs',
+      patterns: [/\blazy\b/iu, /\bdefer(?:red|ring)?\b/iu],
+    },
+  ],
+};
 
 function extractYamlScalar(yamlText, key) {
   const match = yamlText.match(new RegExp(`^${key}:\s*(.+)$`, 'm'));
@@ -68,6 +144,54 @@ function extractYamlList(yamlText, key) {
 async function countMarkdownFiles(dirPath) {
   const entries = await readdir(dirPath, { withFileTypes: true });
   return entries.filter((entry) => entry.isFile() && entry.name.endsWith('.md')).length;
+}
+
+async function readMarkdownFiles(dirPath) {
+  const entries = await readdir(dirPath, { withFileTypes: true });
+  const markdownFiles = entries.filter((entry) => entry.isFile() && entry.name.endsWith('.md'));
+
+  return Promise.all(
+    markdownFiles.map((entry) => readFile(path.join(dirPath, entry.name), 'utf8')),
+  );
+}
+
+async function validateTradeoffCoverage(modulePath, moduleName) {
+  const coverageRules = requiredTradeoffCoverage[moduleName];
+
+  if (!coverageRules) {
+    return [];
+  }
+
+  const markdownSections = [];
+
+  try {
+    markdownSections.push(await readFile(path.join(modulePath, 'README.md'), 'utf8'));
+  } catch {
+    return [`${moduleName}: unable to read README.md for tradeoff validation`];
+  }
+
+  for (const contentDir of ['lessons', 'exercises', 'solutions', 'notes']) {
+    try {
+      markdownSections.push(...(await readMarkdownFiles(path.join(modulePath, contentDir))));
+    } catch {
+      return [`${moduleName}: unable to inspect ${contentDir} for tradeoff validation`];
+    }
+  }
+
+  const combinedMarkdown = markdownSections.join('\n');
+  const issues = [];
+
+  for (const coverageRule of coverageRules) {
+    const hasCoverage = coverageRule.patterns.every((pattern) => pattern.test(combinedMarkdown));
+
+    if (!hasCoverage) {
+      issues.push(
+        `${moduleName}: missing required tradeoff coverage for ${coverageRule.description}`,
+      );
+    }
+  }
+
+  return issues;
 }
 
 async function validateModule(modulePath, moduleName, moduleIndexByName, availableCheckpoints) {
@@ -156,6 +280,8 @@ async function validateModule(modulePath, moduleName, moduleIndexByName, availab
       issues.push(`${moduleName}: notes is missing required file ${noteFile}`);
     }
   }
+
+  issues.push(...(await validateTradeoffCoverage(modulePath, moduleName)));
 
   return issues;
 }

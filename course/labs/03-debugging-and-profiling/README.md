@@ -53,6 +53,10 @@ Write one investigation note with six parts:
 
 The best answer names the first discriminating check for each hypothesis. For example, you might verify whether duplicate refreshes survive a route teardown, then separately verify which components rerender on a filter keystroke and why. A reviewer should be able to follow your reasoning and see why the proposed fixes are smaller than a broad rewrite.
 
+## Runnable Surface Mapping
+
+This lab is designed to map directly onto the planned [Phase 3 dashboard checkpoint scope](../../../apps/phase-3-dashboard/README.md). When that runnable app is scaffolded, the filter toolbar, summary cards, results table, detail drawer, and status banner in that app should expose the same investigative boundaries used here.
+
 ## Module Connection
 
 - Module `10-lifecycle-and-debugging` uses this lab to practice timing, cleanup, and symptom-versus-cause reasoning.

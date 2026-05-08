@@ -1,0 +1,42 @@
+id: 15-performance
+title: Performance
+phase: 3
+level: intermediate
+status: draft
+prerequisites:
+  - 00-prerequisites
+  - 01-angular-foundations
+  - 02-components-and-templates
+  - 03-bindings-and-control-flow
+  - 04-styling-and-ui-structure
+  - 05-directives-and-pipes
+  - 06-dependency-injection-and-services
+  - 07-http-and-data-access
+  - 08-forms
+  - 09-routing
+  - 10-lifecycle-and-debugging
+  - 11-change-detection
+  - 12-rxjs-foundations
+  - 13-rxjs-advanced
+  - 14-signals-and-rxjs-interop
+outcomes:
+  - Build a profiling-first workflow that identifies Angular hot paths before applying optimizations.
+  - Choose targeted render, bundle, and deferral optimizations based on measured evidence instead of generic performance folklore.
+  - Explain which performance changes belong to component structure, reactive state design, route splitting, or deferred rendering.
+  - Reject optimizations that add complexity without improving the measured bottleneck.
+topics:
+  - profiling-workflow
+  - angular-devtools
+  - bundle-shaping
+  - lazy-loading
+  - deferred-rendering
+  - optimization-review
+lessons:
+  - id: 01-profile-before-you-optimize
+    file: lessons/01-profile-before-you-optimize.md
+  - id: 02-shape-the-bundle-and-defer-work
+    file: lessons/02-shape-the-bundle-and-defer-work.md
+  - id: 03-guided-performance-review-of-a-dashboard-route
+    file: lessons/03-guided-performance-review-of-a-dashboard-route.md
+exercise_count: 1
+checkpoint: phase-3-dashboard
