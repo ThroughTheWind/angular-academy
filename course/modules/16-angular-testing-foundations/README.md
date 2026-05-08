@@ -18,11 +18,11 @@ This module turns testing into a boundary decision instead of a confidence ritua
 
 ## Exercise
 
-Review a routed Phase 2 feature and describe which tests should be unit, component, or integration tests. Explain where HTTP and router concerns should be faked, where signal or async state should be observed, and which test ideas would add noise without increasing confidence.
+Complete [exercises/06-testing/README.md](../../../exercises/06-testing/README.md) by turning its TODO-based starter into a real Vitest slice. The target surface is a routed Phase 2 feature with a store, HTTP bootstrap load, resolver, guard, and reactive editor.
 
 ## Shared Surface
 
-Use [apps/phase-2-crud/README.md](../../../apps/phase-2-crud/README.md) as the future runnable destination for this module. Its routed request flow, resolver, guard, service boundary, and reactive form provide the right surfaces for Angular testing foundations before end-to-end automation arrives in the next module.
+Use [exercises/06-testing/README.md](../../../exercises/06-testing/README.md) as the first runnable destination for this module, and [apps/phase-2-crud/README.md](../../../apps/phase-2-crud/README.md) as the broader feature surface it draws from. Together they provide store, resolver, guard, HTTP, async, signal, and reactive-form boundaries before end-to-end automation arrives in the next module.
 
 ## Completion Checklist
 

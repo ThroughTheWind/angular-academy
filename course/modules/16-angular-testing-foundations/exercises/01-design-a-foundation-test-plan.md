@@ -26,3 +26,5 @@ One likely mistake is adding a large routed test for every regression because it
 ## Verification
 
 Write a short test-plan note with five parts: feature question, chosen boundary, Angular-aware setup, rejected overlap, and retest. A reviewer should be able to follow the reasoning without seeing the implementation.
+
+When you are ready to move from planning to code, apply that note to [exercises/06-testing/README.md](../../../../exercises/06-testing/README.md).

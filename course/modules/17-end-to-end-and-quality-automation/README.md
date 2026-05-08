@@ -18,11 +18,11 @@ This module teaches browser automation as a narrow confidence surface, not as a 
 
 ## Exercise
 
-Review a routed CRUD app and describe which two or three user journeys deserve browser automation first. Explain which lower-layer tests should already protect the feature, which Playwright flows add unique value, and which browser tests would only duplicate confidence.
+Complete [exercises/07-end-to-end/README.md](../../../exercises/07-end-to-end/README.md) by turning its starter Playwright slice into a small release-confidence suite. The target surface is the same routed Phase 2 CRUD feature used in the testing-foundations exercise, but the browser layer should only keep the journeys that uniquely prove routed behavior.
 
 ## Shared Surface
 
-Use [apps/phase-2-crud/README.md](../../../apps/phase-2-crud/README.md) as the first runnable destination for this module. Its routed create, edit, detail, and guarded-access flows provide credible browser-level journeys without forcing the course to wait for the later platform app.
+Use [exercises/07-end-to-end/README.md](../../../exercises/07-end-to-end/README.md) as the first runnable destination for this module, and [apps/phase-2-crud/README.md](../../../apps/phase-2-crud/README.md) as the broader feature surface it draws from. Together they provide credible create, edit, detail, and guarded-access flows without forcing the course to wait for the later platform app.
 
 ## Repository Baseline
 

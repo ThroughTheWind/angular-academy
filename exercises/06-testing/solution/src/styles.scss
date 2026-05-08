@@ -1,0 +1,373 @@
+@use 'sass:color';
+
+:root {
+	color-scheme: light;
+	--app-background: #f4ede3;
+	--surface-color: rgba(255, 249, 241, 0.86);
+	--surface-strong: #fffdf8;
+	--border-color: rgba(117, 95, 70, 0.22);
+	--text-color: #1f1c18;
+	--muted-color: #6c6258;
+	--accent-color: #0f766e;
+	--accent-strong: #115e59;
+	--accent-soft: #d7f3ee;
+	--danger-color: #b45309;
+	--danger-strong: #9a3412;
+	--card-shadow: 0 18px 40px rgba(70, 45, 24, 0.12);
+	font-family: 'Space Grotesk', 'IBM Plex Sans', 'Segoe UI', sans-serif;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	min-height: 100%;
+}
+
+body {
+	margin: 0;
+	background:
+		radial-gradient(circle at top left, rgba(15, 118, 110, 0.18), transparent 24%),
+		radial-gradient(circle at top right, rgba(180, 83, 9, 0.12), transparent 20%),
+		linear-gradient(180deg, #f6f0e7 0%, #efe4d5 100%);
+	color: var(--text-color);
+}
+
+button,
+input,
+textarea,
+select {
+	font: inherit;
+}
+
+a {
+	color: inherit;
+}
+
+.eyebrow {
+	margin: 0 0 8px;
+	color: var(--accent-strong);
+	font-size: 0.8rem;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+}
+
+.intro,
+.panel p,
+.field .helper,
+.empty-state,
+.inline-warning,
+.meta-row,
+.info-list,
+.stack {
+	color: var(--muted-color);
+}
+
+.panel {
+	padding: 28px;
+	border: 1px solid var(--border-color);
+	border-radius: 30px;
+	background: var(--surface-color);
+	box-shadow: var(--card-shadow);
+	backdrop-filter: blur(10px);
+}
+
+.section-heading {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+	margin-bottom: 24px;
+}
+
+.section-heading h2,
+.request-card h3 {
+	margin: 0;
+}
+
+.section-heading p {
+	max-width: 60ch;
+}
+
+.metric-grid,
+.request-grid,
+.detail-grid,
+.form-grid {
+	display: grid;
+	gap: 16px;
+}
+
+.metric-grid {
+	grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+	margin-bottom: 16px;
+}
+
+.metric-card,
+.request-card {
+	padding: 20px;
+	border: 1px solid rgba(117, 95, 70, 0.16);
+	border-radius: 24px;
+	background: var(--surface-strong);
+}
+
+.metric-card strong {
+	display: block;
+	margin-top: 8px;
+	font-size: 2rem;
+	line-height: 1;
+}
+
+.request-grid,
+.detail-grid {
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.card-top,
+.meta-row,
+.pill-row,
+.action-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.meta-row,
+.pill-row,
+.action-row {
+	margin-top: 16px;
+}
+
+.status-pill,
+.risk-pill,
+.tag-pill {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 34px;
+	padding: 0 12px;
+	border-radius: 999px;
+	font-size: 0.88rem;
+	font-weight: 600;
+}
+
+.status-draft {
+	background: rgba(117, 95, 70, 0.1);
+	color: #5f5243;
+}
+
+.status-review {
+	background: rgba(15, 118, 110, 0.12);
+	color: #115e59;
+}
+
+.status-scheduled {
+	background: rgba(180, 83, 9, 0.12);
+	color: #9a3412;
+}
+
+.status-released {
+	background: rgba(30, 64, 175, 0.12);
+	color: #1d4ed8;
+}
+
+.risk-low {
+	background: rgba(15, 118, 110, 0.12);
+	color: #115e59;
+}
+
+.risk-medium {
+	background: rgba(191, 87, 0, 0.14);
+	color: #b45309;
+}
+
+.risk-high {
+	background: rgba(185, 28, 28, 0.12);
+	color: #b91c1c;
+}
+
+.tag-pill {
+	background: rgba(29, 78, 216, 0.12);
+	color: #1d4ed8;
+}
+
+.primary-button,
+.secondary-link,
+.action-link,
+.ghost-button,
+.danger-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 42px;
+	padding: 0 16px;
+	border-radius: 999px;
+	border: 1px solid transparent;
+	font-weight: 600;
+	text-decoration: none;
+	cursor: pointer;
+	transition:
+		transform 140ms ease,
+		filter 140ms ease,
+		background 140ms ease,
+		border-color 140ms ease;
+}
+
+.primary-button,
+.action-link {
+	background: linear-gradient(135deg, var(--accent-color), var(--accent-strong));
+	color: #f8fffd;
+}
+
+.secondary-link,
+.ghost-button {
+	border-color: var(--border-color);
+	background: transparent;
+	color: var(--text-color);
+}
+
+.danger-button {
+	background: linear-gradient(135deg, var(--danger-color), var(--danger-strong));
+	color: #fff7f2;
+}
+
+.primary-button:hover,
+.primary-button:focus-visible,
+.secondary-link:hover,
+.secondary-link:focus-visible,
+.action-link:hover,
+.action-link:focus-visible,
+.ghost-button:hover,
+.ghost-button:focus-visible,
+.danger-button:hover,
+.danger-button:focus-visible {
+	transform: translateY(-1px);
+	filter: brightness(1.02);
+}
+
+.field,
+.checkbox-row {
+	display: grid;
+	gap: 8px;
+}
+
+.field--wide {
+	grid-column: 1 / -1;
+}
+
+.field input,
+.field select,
+.field textarea {
+	width: 100%;
+	border: 1px solid rgba(117, 95, 70, 0.2);
+	border-radius: 18px;
+	background: #fffdf8;
+	color: var(--text-color);
+}
+
+.field input,
+.field select {
+	min-height: 48px;
+	padding: 0 14px;
+}
+
+.field textarea {
+	min-height: 132px;
+	padding: 14px;
+	resize: vertical;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+	outline: 2px solid rgba(15, 118, 110, 0.22);
+	border-color: var(--accent-color);
+}
+
+.checkbox-row {
+	grid-template-columns: 20px 1fr;
+	align-items: start;
+}
+
+.checkbox-row input {
+	width: 18px;
+	height: 18px;
+	margin-top: 2px;
+	accent-color: var(--accent-color);
+}
+
+.form-grid {
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.form-grid .action-row {
+	grid-column: 1 / -1;
+}
+
+.info-list {
+	display: grid;
+	grid-template-columns: minmax(0, 160px) minmax(0, 1fr);
+	gap: 12px 16px;
+	margin: 0;
+}
+
+.info-list dt {
+	font-weight: 700;
+}
+
+.info-list dd {
+	margin: 0;
+}
+
+.stack {
+	display: grid;
+	gap: 12px;
+	padding-left: 18px;
+}
+
+.empty-state,
+.inline-warning {
+	padding: 18px 20px;
+	border-radius: 20px;
+	border: 1px dashed rgba(117, 95, 70, 0.28);
+	background: rgba(255, 253, 248, 0.7);
+}
+
+.inline-warning {
+	border-style: solid;
+	border-color: rgba(180, 83, 9, 0.24);
+	background: rgba(255, 244, 230, 0.9);
+}
+
+.error-text {
+	color: #b91c1c;
+}
+
+@media (max-width: 720px) {
+	.panel {
+		padding: 20px;
+		border-radius: 24px;
+	}
+
+	.section-heading,
+	.card-top,
+	.meta-row,
+	.action-row {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.form-grid,
+	.detail-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.info-list {
+		grid-template-columns: 1fr;
+	}
+}
+/* You can add global styles to this file, and also import other style files */

@@ -17,3 +17,5 @@ Depending on the feature, a valid slice could include more router collaboration 
 ## Angular-Specific Judgment
 
 Angular testing is strongest when TestBed, router setup, and HTTP fakes are used to reveal framework behavior only where the feature actually depends on it. Strong tests respect ownership boundaries in the same way strong production code does.
+
+The runnable follow-up for this plan now lives at [exercises/06-testing/README.md](../../../../exercises/06-testing/README.md).

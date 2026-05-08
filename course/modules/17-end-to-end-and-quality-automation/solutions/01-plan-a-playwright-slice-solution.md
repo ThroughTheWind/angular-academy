@@ -17,3 +17,5 @@ Depending on the feature, a valid Playwright slice could focus more on access co
 ## Angular-Specific Judgment
 
 Angular features already have strong lower-layer tools for logic, component, router, and HTTP collaboration. Playwright becomes valuable when it proves the routed browser experience that those tools intentionally stop short of proving.
+
+The runnable follow-up for this plan now lives at [exercises/07-end-to-end/README.md](../../../../exercises/07-end-to-end/README.md).

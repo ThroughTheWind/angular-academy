@@ -1,0 +1,54 @@
+[
+  {
+    "id": 201,
+    "title": "Payments retry window",
+    "owner": "Nadia Ross",
+    "environment": "payments",
+    "summary": "Move payment retry jobs into the new queue window so failed settlements recover without manual replay.",
+    "status": "review",
+    "risk": "medium",
+    "scheduledDate": "2026-05-14",
+    "requiresCoordinator": true,
+    "rollbackPlan": "Re-enable the current retry worker pool and restore the existing queue schedule from the previous deployment config.",
+    "updatedAt": "2026-05-05T09:30:00.000Z"
+  },
+  {
+    "id": 202,
+    "title": "Operations dashboard alert cleanup",
+    "owner": "Marco Velez",
+    "environment": "operations",
+    "summary": "Archive low-signal alerts and tighten the dashboard thresholds so the on-call queue surfaces only actionable incidents.",
+    "status": "scheduled",
+    "risk": "low",
+    "scheduledDate": "2026-05-18",
+    "requiresCoordinator": false,
+    "rollbackPlan": "Restore the prior alert rule group from the dashboard configuration backup and reopen the archived channels.",
+    "updatedAt": "2026-05-06T15:10:00.000Z"
+  },
+  {
+    "id": 203,
+    "title": "Customer app rollout toggle",
+    "owner": "Priya Shah",
+    "environment": "customer-app",
+    "summary": "Enable the staged account-switcher rollout for ten percent of traffic before opening the feature to the full customer app audience.",
+    "status": "draft",
+    "risk": "high",
+    "scheduledDate": null,
+    "requiresCoordinator": true,
+    "rollbackPlan": "Disable the rollout flag, clear the staged audience segment, and pin the app to the previous feature manifest.",
+    "updatedAt": "2026-05-04T12:20:00.000Z"
+  },
+  {
+    "id": 204,
+    "title": "Ledger reconciliation release",
+    "owner": "Jules Carter",
+    "environment": "payments",
+    "summary": "Promote the reconciliation workflow to production so daily ledger mismatches close without manual spreadsheet recovery.",
+    "status": "released",
+    "risk": "medium",
+    "scheduledDate": "2026-05-02",
+    "requiresCoordinator": false,
+    "rollbackPlan": "Switch reconciliation back to the prior worker image and replay the last successful ledger snapshot for the affected window.",
+    "updatedAt": "2026-05-02T18:45:00.000Z"
+  }
+]

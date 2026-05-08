@@ -1,0 +1,50 @@
+<main class="checkpoint-shell">
+  <header class="checkpoint-header">
+    <div>
+      <p class="eyebrow">Angular Academy checkpoint</p>
+      <h1>Phase 2 change operations center</h1>
+      <p class="intro">
+        This checkpoint turns the Phase 2 modules into one CRUD workflow. The app boots from
+        HTTP data, keeps feature state in an injected store, edits requests through a reactive
+        form, and uses routing, a guard, and a resolver to keep screen ownership clear.
+      </p>
+    </div>
+
+    <label class="access-toggle">
+      <span>Coordinator access</span>
+      <input
+        type="checkbox"
+        [checked]="coordinatorAccess()"
+        (change)="updateCoordinatorAccess($event)"
+      />
+    </label>
+  </header>
+
+  <nav class="checkpoint-nav" aria-label="Checkpoint sections">
+    <a routerLink="/overview" routerLinkActive="is-active">Overview</a>
+    <a
+      routerLink="/requests"
+      routerLinkActive="is-active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >
+      Requests
+    </a>
+    <a routerLink="/requests/new" routerLinkActive="is-active">New request</a>
+  </nav>
+
+  <section class="checkpoint-layout">
+    <section class="checkpoint-main">
+      <router-outlet />
+    </section>
+
+    <aside class="checkpoint-notes">
+      <h2>What this checkpoint reinforces</h2>
+      <ul>
+        <li>feature state owned by an injected store service</li>
+        <li>HTTP bootstrap data mapped into UI-friendly records</li>
+        <li>reactive forms with conditional validation</li>
+        <li>route structure, guards, and resolvers working together</li>
+      </ul>
+    </aside>
+  </section>
+</main>

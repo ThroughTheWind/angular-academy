@@ -26,3 +26,5 @@ One likely mistake is broadening the browser suite after every bug until it beco
 ## Verification
 
 Write a short browser-testing note with five parts: release risk, chosen journeys, lower-layer coverage, rejected overlap, and retest. A reviewer should be able to follow the reasoning without seeing the implementation.
+
+When you are ready to move from planning to code, apply that note to [exercises/07-end-to-end/README.md](../../../../exercises/07-end-to-end/README.md).

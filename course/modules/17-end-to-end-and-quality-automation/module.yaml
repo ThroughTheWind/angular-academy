@@ -27,7 +27,7 @@ outcomes:
   - Design release-confidence checks that include browser flow, navigation confidence, and quality assertions without rebuilding the whole test pyramid in the browser.
   - Reject end-to-end suites that are broad, flaky, or redundant relative to the lower-layer confidence already in place.
 topics:
-  - playwight-baseline
+  - playwright-baseline
   - user-journeys
   - smoke-coverage
   - quality-assertions

@@ -205,8 +205,8 @@ Goal: teach the production-facing Angular surface, including testing layers, ren
 
 ### Exercises And Apps
 
-- `[>]` add testing exercises across unit, component, router, HTTP, async, and signals flows
-- `[ ]` add end-to-end and release-confidence exercises across user journeys, accessibility assertions, and SSR smoke checks
+- `[~]` add testing exercises across unit, component, router, HTTP, async, and signals flows
+- `[~]` add end-to-end and release-confidence exercises across user journeys, accessibility assertions, and SSR smoke checks
 - `[ ]` add accessibility review exercises
 - `[ ]` add SSR, prerender, and hydration debugging exercises
 - `[ ]` scaffold the platform-focused application slice with SSR, transfer state, and browser-server boundary examples
@@ -293,8 +293,8 @@ Use this queue for immediate implementation unless a blocking issue appears.
 5. `[x]` create module `20-auth-and-application-security`
 6. `[x]` create module `21-delivery-pwa-and-operations`
 7. `[x]` create module `22-i18n-and-localization`
-8. `[>]` add the first testing exercise slice across unit, component, router, HTTP, async, and signals coverage
-9. `[ ]` add the first end-to-end and release-confidence exercise slice
+8. `[x]` add the first testing exercise slice across unit, component, router, HTTP, async, and signals coverage
+9. `[x]` add the first end-to-end and release-confidence exercise slice
 10. `[ ]` scaffold the platform-focused application slice with SSR, transfer state, and browser-server boundary examples
 
 ## Blockers And Risk Rules
