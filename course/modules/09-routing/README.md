@@ -22,7 +22,7 @@ Use the runnable exercise set in [../../../exercises/05-routing/README.md](../..
 
 ## Completion Checklist
 
-See `notes/completion-checklist.md` before moving into the runnable Phase 2 exercises and CRUD checkpoint app.
+See `notes/completion-checklist.md` before moving into the runnable Phase 2 exercises and [../../../apps/phase-2-crud/README.md](../../../apps/phase-2-crud/README.md).
 
 ## Exit Criteria
 

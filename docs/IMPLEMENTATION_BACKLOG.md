@@ -143,11 +143,11 @@ Goal: move from component basics to real application structure.
 - `[x]` add an HTTP and data-access exercise set
 - `[x]` add a forms exercise set
 - `[x]` add a routing exercise set
-- `[ ]` scaffold the phase 2 CRUD checkpoint app
+- `[x]` scaffold the phase 2 CRUD checkpoint app
 
 ### Supporting Scope
 
-- `[ ]` add validation for module prerequisites and checkpoint references
+- `[x]` add validation for module prerequisites and checkpoint references
 - `[x]` add contributor guidance for exercise starter and solution parity
 
 Exit criteria:
@@ -162,7 +162,7 @@ Goal: teach the Angular topics that separate intermediate developers from strong
 
 ### Modules
 
-- `[ ]` create `10-lifecycle-and-debugging`
+- `[x]` create `10-lifecycle-and-debugging`
 - `[ ]` create `11-change-detection`
 - `[ ]` create `12-rxjs-foundations`
 - `[ ]` create `13-rxjs-advanced`
@@ -280,10 +280,10 @@ Use this queue for immediate implementation unless a blocking issue appears.
 2. `[x]` add an HTTP and data-access exercise set
 3. `[x]` add a forms exercise set
 4. `[x]` add a routing exercise set
-5. `[>]` scaffold the phase 2 CRUD checkpoint app
-6. `[>]` add validation for module prerequisites and checkpoint references
-7. `[>]` extend root validation to the new phase 2 runnable exercise packages when they exist
-8. `[>]` create module `10-lifecycle-and-debugging`
+5. `[x]` scaffold the phase 2 CRUD checkpoint app
+6. `[x]` add validation for module prerequisites and checkpoint references
+7. `[x]` extend root validation to the new phase 2 runnable exercise packages when they exist
+8. `[x]` create module `10-lifecycle-and-debugging`
 9. `[>]` create module `11-change-detection`
 10. `[>]` create module `12-rxjs-foundations`
 

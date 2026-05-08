@@ -569,6 +569,106 @@
 				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm validate"
 			],
 			"isBackground": false
+		},
+		{
+			"label": "Scaffold phase 2 CRUD app",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& pnpm dlx @angular/cli@21 new phase-2-crud --directory apps/phase-2-crud --skip-git --package-manager pnpm --style scss --routing true --ssr false --skip-tests --defaults --interactive false --force --ai-config none"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Install workspace dependencies after phase 2 scaffold",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& pnpm install --no-frozen-lockfile"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build phase 2 CRUD checkpoint app",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm --filter phase-2-crud build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Rebuild phase 2 CRUD checkpoint app",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm --filter phase-2-crud build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Validate repository after phase 2 checkpoint",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm validate"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Validate course metadata with new checks",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm run validate:course"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run repository validation after validator update",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm validate"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Run full validation with phase 2 exercises",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm validate"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Validate course after module 10",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm run validate:course"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Final repository validation after module 10",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"set COREPACK_ENABLE_DOWNLOAD_PROMPT=0&& set CI=1&& set NG_CLI_ANALYTICS=false&& pnpm validate"
+			],
+			"isBackground": false
 		}
 	]
 }
